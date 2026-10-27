@@ -127,6 +127,21 @@ export default function ContactForm() {
       >
         Send Us a Message
       </h2>
+      <p
+        className="text-sm leading-relaxed rounded-xl px-4 py-3 mb-5"
+        style={{
+          color: "var(--text-secondary)",
+          background: "rgba(239, 68, 68, 0.06)",
+          border: "1px solid rgba(239, 68, 68, 0.2)",
+        }}
+      >
+        <strong style={{ color: "var(--text-primary)" }}>
+          This form is for client project inquiries only.
+        </strong>{" "}
+        We are <strong>not hiring</strong> at the moment — job applications and
+        CVs sent here will not be reviewed. Future openings will be announced
+        on our Careers page.
+      </p>
       <form onSubmit={handleSubmit} className="space-y-5">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { jobs, departments } from "@/data/jobs";
 import JobFilter from "@/components/JobFilter";
 
@@ -80,7 +79,7 @@ export default function CareersPage() {
               color: "var(--electric-blue)",
             }}
           >
-            We&apos;re Hiring
+            Not Hiring Right Now
           </div>
           <h1
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
@@ -94,6 +93,23 @@ export default function CareersPage() {
           >
             Build the future of AI-powered business solutions with a global,
             remote-first team that values innovation, growth, and real impact.
+          </p>
+          <p
+            className="text-base md:text-lg leading-relaxed max-w-2xl mx-auto mt-6 rounded-xl px-6 py-4"
+            style={{
+              color: "var(--text-secondary)",
+              background: "var(--bg-card)",
+              border: "1px solid var(--card-border)",
+            }}
+          >
+            <strong style={{ color: "var(--text-primary)" }}>
+              We are not hiring at the moment — all positions are currently
+              filled.
+            </strong>{" "}
+            New openings will be announced on this page soon, whenever we need
+            to grow the team. Please do not send CVs or messages now. If you&apos;d
+            like to be considered later, you may leave your email below and
+            we&apos;ll reach out ourselves when hiring opens.
           </p>
         </div>
       </section>
@@ -158,8 +174,9 @@ export default function CareersPage() {
             className="text-center text-lg section-head max-w-2xl mx-auto"
             style={{ color: "var(--text-secondary)" }}
           >
-            Find the role that fits your skills and passion. All positions are
-            fully remote.
+            All roles below are currently <strong>closed</strong> — they&apos;re
+            listed so you can see the kind of positions we hire for. When a
+            role reopens, it will be marked here.
           </p>
           <JobFilter jobs={jobs} departments={departments} />
         </div>
@@ -181,25 +198,26 @@ export default function CareersPage() {
             className="font-display text-2xl md:text-3xl font-bold mb-4"
             style={{ color: "var(--text-primary)" }}
           >
-            Don&apos;t See a Role That Fits?
+            Want Us to Contact You Later?
           </h2>
           <p
             className="text-lg mb-8 max-w-lg mx-auto"
             style={{ color: "var(--text-secondary)" }}
           >
-            We&apos;re always looking for talented people. Send us your resume
-            and we&apos;ll reach out when there&apos;s a match.
+            We&apos;re not hiring right now, but you can leave your email and
+            resume for the future. We&apos;ll contact you ourselves when a
+            matching role opens — no need to follow up.
           </p>
-          <Link
-            href="/contact?subject=General+Application"
+          <a
+            href="mailto:arif.frelance@gmail.com?subject=Future%20Opportunity%20—%20Resume%20on%20File"
             className="inline-block px-8 py-4 rounded-xl text-base font-semibold text-white no-underline transition-all duration-300 hover:-translate-y-0.5"
             style={{
               background: "var(--gradient-blue)",
               boxShadow: "0 4px 20px var(--shadow-glow)",
             }}
           >
-            Send Your Resume →
-          </Link>
+            Leave Your Email for Future Openings →
+          </a>
         </div>
       </section>
     </>

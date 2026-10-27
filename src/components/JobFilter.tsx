@@ -74,6 +74,17 @@ export default function JobFilter({ jobs, departments }: JobFilterProps) {
                   {job.department}
                 </span>
               </div>
+              <div className="mb-3">
+                <span
+                  className="text-xs font-semibold px-3 py-1 rounded-full"
+                  style={{
+                    background: "rgba(239, 68, 68, 0.1)",
+                    color: "#ef4444",
+                  }}
+                >
+                  Hiring Closed
+                </span>
+              </div>
 
               <div
                 className="flex flex-wrap gap-4 text-sm mb-4"
@@ -101,7 +112,7 @@ export default function JobFilter({ jobs, departments }: JobFilterProps) {
                 className="inline-flex items-center gap-1.5 text-sm font-semibold no-underline transition-all duration-300"
                 style={{ color: "var(--electric-blue)" }}
               >
-                Apply Now
+                View Details
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </Link>
             </div>
@@ -123,7 +134,7 @@ export default function JobFilter({ jobs, departments }: JobFilterProps) {
             No open roles in this department
           </h3>
           <p className="text-sm" style={{ color: "var(--text-muted)" }}>
-            Check back soon or send us your resume for future opportunities.
+            We are not hiring right now — new openings will be announced here.
           </p>
         </div>
       )}

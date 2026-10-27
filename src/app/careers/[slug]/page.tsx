@@ -230,21 +230,23 @@ export default async function JobDetailPage({
                 className="font-display text-2xl font-bold mb-3"
                 style={{ color: "var(--text-primary)" }}
               >
-                Ready to Apply?
+                This Role Is Currently Closed
               </h2>
               <p className="mb-6" style={{ color: "var(--text-secondary)" }}>
-                Send us your application and let&apos;s build something great together.
+                We are not hiring for this position right now. You may leave
+                your email and resume for the future — we&apos;ll contact you
+                ourselves when it reopens.
               </p>
-              <Link
-                href={`/contact?subject=${encodeURIComponent(`Application: ${job.title}`)}`}
+              <a
+                href={`mailto:arif.frelance@gmail.com?subject=${encodeURIComponent(`Future Opportunity — ${job.title}`)}`}
                 className="inline-block px-8 py-4 rounded-xl text-base font-semibold text-white no-underline transition-all duration-300 hover:-translate-y-0.5"
                 style={{
                   background: "var(--gradient-blue)",
                   boxShadow: "0 4px 20px var(--shadow-glow)",
                 }}
               >
-                Apply Now →
-              </Link>
+                Leave Email for Future Openings →
+              </a>
             </div>
           </div>
 
@@ -298,16 +300,16 @@ export default async function JobDetailPage({
                 ))}
               </div>
 
-              <Link
-                href={`/contact?subject=${encodeURIComponent(`Application: ${job.title}`)}`}
-                className="block w-full mt-6 px-6 py-3.5 rounded-xl text-center text-sm font-semibold text-white no-underline transition-all duration-300 hover:-translate-y-0.5"
+              <div
+                className="block w-full mt-6 px-6 py-3.5 rounded-xl text-center text-sm font-semibold"
                 style={{
-                  background: "var(--gradient-blue)",
-                  boxShadow: "0 4px 20px var(--shadow-glow)",
+                  background: "rgba(239, 68, 68, 0.1)",
+                  color: "#ef4444",
+                  border: "1px solid rgba(239, 68, 68, 0.25)",
                 }}
               >
-                Apply for This Role →
-              </Link>
+                Hiring Closed
+              </div>
 
               <Link
                 href="/careers"
