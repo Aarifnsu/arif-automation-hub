@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { navLinks, serviceCategories } from "@/data/services";
+import Brand from "./Brand";
 import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
@@ -61,7 +62,7 @@ export default function Navbar() {
           borderBottom: "1px solid var(--card-border)",
         }}
       >
-        <div className="max-w-[1280px] mx-auto flex items-center justify-between h-[80px] xl:h-[96px] px-4 xl:px-5 gap-3 relative">
+        <div className="max-w-[1280px] mx-auto flex items-center justify-between h-[72px] xl:h-[80px] px-4 min-[1312px]:px-0 gap-3 relative">
           {/* Mobile burger */}
           <button
             className="hidden max-md:flex flex-col gap-[5px] bg-transparent border-none cursor-pointer absolute left-4 z-10"
@@ -98,23 +99,21 @@ export default function Navbar() {
           {/* Logo */}
           <Link
             href="/"
-            className="flex items-center gap-2.5 no-underline md:ml-10 xl:ml-16 max-md:absolute max-md:left-1/2 max-md:-translate-x-1/2"
+            aria-label="3AH home"
+            className="flex items-center gap-2 no-underline max-md:absolute max-md:left-1/2 max-md:-translate-x-1/2"
           >
             <Image
-              src="/images/arif-automation-hub-icon-transparent.webp"
-              alt="Arif AI Automation Hub"
+              src="/images/3ah-icon.webp"
+              alt=""
               width={80}
               height={80}
-              className="rounded-[14px] w-[60px] h-[60px] md:w-[64px] md:h-[64px] xl:w-[80px] xl:h-[80px]"
-              style={{
-                boxShadow: "var(--logo-glow)",
-                background: "var(--logo-bg)",
-              }}
+              className="w-10 h-10 xl:w-11 xl:h-11"
             />
+            <Brand className="text-[32px] md:text-[26px] lg:text-[32px] xl:text-[38px]" />
           </Link>
 
           {/* Desktop menu */}
-          <ul className="flex items-center justify-center gap-1.5 lg:gap-2 xl:gap-4 list-none max-md:hidden flex-1 min-w-0 xl:flex-none xl:absolute xl:left-1/2 xl:-translate-x-1/2">
+          <ul className="flex items-center justify-center gap-0 lg:gap-1 xl:gap-1.5 list-none max-md:hidden flex-1 min-w-0 xl:flex-none xl:absolute xl:left-1/2 xl:-translate-x-1/2">
             {navLinks.map((link) =>
               link.hasMega ? (
                 <li
@@ -125,23 +124,20 @@ export default function Navbar() {
                   onMouseLeave={handleMegaLeave}
                 >
                   <button
-                    className="flex items-center gap-1 xl:gap-1.5 cursor-pointer transition-colors duration-200 text-[12px] xl:text-[13px] font-semibold px-3 lg:px-3.5 xl:px-5 py-2 xl:py-2.5 rounded-full whitespace-nowrap"
+                    className="flex items-center gap-1 xl:gap-1.5 cursor-pointer transition-colors duration-200 text-[12.5px] lg:text-[14px] xl:text-[15px] font-medium px-2 lg:px-3 xl:px-4 py-2 xl:py-2.5 rounded-full whitespace-nowrap"
                     style={{
                       color: megaOpen ? "var(--electric-blue)" : "var(--text-secondary)",
-                      background: megaOpen ? "var(--nav-pill-active-bg)" : "var(--bg-card)",
-                      border: `1px solid ${megaOpen ? "var(--electric-blue)" : "var(--card-border)"}`,
-                      boxShadow: "0 2px 10px var(--shadow-color)",
+                      background: megaOpen ? "var(--nav-pill-active-bg)" : "transparent",
+                      border: "1px solid transparent",
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.borderColor = "var(--electric-blue)";
                       e.currentTarget.style.color = "var(--electric-blue)";
                       e.currentTarget.style.background = "var(--nav-pill-active-bg)";
                     }}
                     onMouseLeave={(e) => {
                       if (megaOpen) return;
-                      e.currentTarget.style.borderColor = "var(--card-border)";
                       e.currentTarget.style.color = "var(--text-secondary)";
-                      e.currentTarget.style.background = "var(--bg-card)";
+                      e.currentTarget.style.background = "transparent";
                     }}
                     onClick={() => setMegaOpen(!megaOpen)}
                   >
@@ -164,28 +160,25 @@ export default function Navbar() {
                 <li key={link.label}>
                   <Link
                     href={link.href}
-                    className="no-underline text-[12px] xl:text-[13px] font-semibold px-3 lg:px-3.5 xl:px-5 py-2 xl:py-2.5 rounded-full transition-colors duration-200 whitespace-nowrap"
+                    className="no-underline text-[12.5px] lg:text-[14px] xl:text-[15px] font-medium px-2 lg:px-3 xl:px-4 py-2 xl:py-2.5 rounded-full transition-colors duration-200 whitespace-nowrap"
                     style={{
                       color:
                         pathname === link.href
                           ? "var(--electric-blue)"
                           : "var(--text-secondary)",
-                      background: pathname === link.href ? "var(--nav-pill-active-bg)" : "var(--bg-card)",
-                      border: pathname === link.href ? "1px solid var(--electric-blue)" : "1px solid var(--card-border)",
-                      boxShadow: "0 2px 10px var(--shadow-color)",
+                      background: pathname === link.href ? "var(--nav-pill-active-bg)" : "transparent",
+                      border: "1px solid transparent",
                     }}
                     onMouseEnter={(e) => {
                       if (pathname !== link.href) {
-                        e.currentTarget.style.borderColor = "var(--electric-blue)";
                         e.currentTarget.style.color = "var(--electric-blue)";
                         e.currentTarget.style.background = "var(--nav-pill-active-bg)";
                       }
                     }}
                     onMouseLeave={(e) => {
                       if (pathname !== link.href) {
-                        e.currentTarget.style.borderColor = "var(--card-border)";
                         e.currentTarget.style.color = "var(--text-secondary)";
-                        e.currentTarget.style.background = "var(--bg-card)";
+                        e.currentTarget.style.background = "transparent";
                       }
                     }}
                   >
@@ -340,25 +333,7 @@ export default function Navbar() {
           transform: sidebarOpen ? "translateX(0)" : "translateX(-100%)",
         }}
       >
-        <div className="p-5">
-          {/* Sidebar header */}
-          <div
-            className="flex items-center gap-2.5 pb-4 mb-4"
-            style={{ borderBottom: "1px solid var(--card-border)" }}
-          >
-            <Image
-              src="/images/arif-automation-hub-icon-transparent.webp"
-              alt="Arif AI Automation Hub"
-              width={64}
-              height={64}
-              className="rounded-[14px]"
-              style={{
-                boxShadow: "var(--logo-glow)",
-                background: "var(--logo-bg)",
-              }}
-            />
-          </div>
-
+        <div className="px-5 pb-5 pt-[132px]">
           {/* Sidebar links */}
           <div className="flex flex-col gap-0.5">
             {navLinks.map((link) =>

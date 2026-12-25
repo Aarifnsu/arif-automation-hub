@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how Arif AI Automation Hub collects, uses, and protects your personal information.",
+    "Learn how 3AH collects, uses, and protects your personal information.",
 };
 
 const sections = [
@@ -86,7 +86,7 @@ To exercise any of these rights, please contact us using the information provide
     content: `If you have any questions about this Privacy Policy or our data practices, please contact us at:
 
 - Email: arif.frelance@gmail.com
-- Website: https://arifautomationhub.com/contact
+- Website: https://arifaiautomationhub.com/contact
 
 We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date.`,
   },
@@ -127,7 +127,7 @@ export default function PrivacyPage() {
               className="leading-relaxed mb-10"
               style={{ color: "var(--text-secondary)" }}
             >
-              At Arif AI Automation Hub, we are committed to protecting your
+              At 3AH (Arif AI Automation Hub), we are committed to protecting your
               privacy and ensuring the security of your personal information.
               This Privacy Policy outlines how we collect, use, disclose, and
               safeguard your information when you visit our website or use our

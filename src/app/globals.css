@@ -2,19 +2,21 @@
 
 /* ===== THEME VARIABLES ===== */
 :root[data-theme="dark"] {
-  --bg-primary: #0c1929;
-  --bg-secondary: #0f2035;
-  --bg-card: #132742;
-  --bg-card-hover: #183050;
-  --card-border: #1e3a5f;
+  --bg-primary: #060d1c;
+  --bg-secondary: #0a1529;
+  --bg-card: #0f1f3a;
+  --bg-card-hover: #14294b;
+  --card-border: #1f3761;
   --text-primary: #ffffff;
-  --text-secondary: #b0c4de;
-  --text-muted: #7a9cc6;
-  --nav-bg: rgba(12, 25, 41, 0.9);
-  --electric-blue: #2563eb;
-  --neon-cyan: #06b6d4;
+  --text-secondary: #b9c9e0;
+  --text-muted: #8ba6cb;
+  --nav-bg: rgba(6, 13, 28, 0.88);
+  --electric-blue: #5b9bff;
+  --neon-cyan: #22d3ee;
   --cyan-glow: #22d3ee;
-  --gradient-blue: linear-gradient(135deg, #2563eb, #06b6d4);
+  --gradient-blue: linear-gradient(135deg, #2563eb, #0277b5);
+  --gradient-text: linear-gradient(100deg, #5b9bff, #22e0f5);
+  --brand-silver: #e3eaf5;
   --gradient-glow: linear-gradient(135deg, #06b6d4, #22d3ee);
   --shadow-color: rgba(0, 0, 0, 0.4);
   --shadow-glow: rgba(37, 99, 235, 0.15);
@@ -22,13 +24,13 @@
   --hero-glow1: rgba(37, 99, 235, 0.12);
   --hero-glow2: rgba(6, 182, 212, 0.08);
   --grid-line: rgba(37, 99, 235, 0.04);
-  --trust-bg: #0a1525;
+  --trust-bg: #0a1529;
   --bar-btn-bg: rgba(255, 255, 255, 0.15);
   --bar-btn-border: rgba(255, 255, 255, 0.3);
   --logo-glow: 0 0 16px rgba(37, 99, 235, 0.5), 0 0 32px rgba(6, 182, 212, 0.25);
   --logo-bg: rgba(255, 255, 255, 0.08);
   --nav-pill-active-bg: #16305a;
-  --menu-bg: #132742;
+  --menu-bg: #0c1a32;
   --overlay-dim: rgba(2, 8, 18, 0.55);
 }
 
@@ -41,12 +43,14 @@
   --card-border: rgba(37, 99, 235, 0.22);
   --text-primary: #0c1929;
   --text-secondary: #335577;
-  --text-muted: #5a7aa3;
+  --text-muted: #456289;
   --nav-bg: rgba(219, 234, 254, 0.85);
-  --electric-blue: #2563eb;
-  --neon-cyan: #0891b2;
+  --electric-blue: #1d4ed8;
+  --neon-cyan: #0e7490;
   --cyan-glow: #0e7490;
-  --gradient-blue: linear-gradient(135deg, #2563eb, #0891b2);
+  --gradient-blue: linear-gradient(135deg, #2563eb, #0277b5);
+  --gradient-text: linear-gradient(100deg, #1d4ed8, #0e7490);
+  --brand-silver: #1b3357;
   --gradient-glow: linear-gradient(135deg, #0891b2, #0e7490);
   --shadow-color: rgba(37, 99, 235, 0.1);
   --shadow-glow: rgba(37, 99, 235, 0.16);
@@ -243,7 +247,7 @@ body {
 
 /* ===== UTILITY CLASSES ===== */
 .gradient-text {
-  background: var(--gradient-blue);
+  background: var(--gradient-text);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -262,4 +266,56 @@ body {
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 16px;
+}
+
+/* ===== 3AH BRAND ===== */
+.btn-primary {
+  background: var(--gradient-blue);
+  box-shadow: 0 6px 24px var(--shadow-glow);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.12);
+}
+.btn-outline {
+  border: 1px solid var(--card-border);
+  color: var(--text-primary);
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.btn-outline:hover {
+  border-color: var(--electric-blue);
+  background: var(--hero-glow1);
+}
+.brand-panel {
+  background: linear-gradient(150deg, rgba(37, 99, 235, 0.2), rgba(6, 182, 212, 0.05) 60%),
+    var(--menu-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 30px 70px var(--shadow-color);
+}
+.hero-backdrop {
+  background: radial-gradient(52% 70% at 82% 30%, rgba(37, 99, 235, 0.24), transparent 70%),
+    radial-gradient(40% 50% at 5% 100%, rgba(6, 182, 212, 0.12), transparent 70%);
+}
+.brand-row {
+  animation: fade-in-up 0.5s ease both;
+}
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--neon-cyan);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

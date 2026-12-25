@@ -42,7 +42,7 @@ export default function PortfolioPage() {
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}
           >
-            Our <span className="gradient-text">Portfolio</span>
+            3AH <span className="gradient-text">Portfolio</span>
           </h1>
           <p
             className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"

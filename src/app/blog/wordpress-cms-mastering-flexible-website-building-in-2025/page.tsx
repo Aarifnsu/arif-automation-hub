@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "WordPress & CMS: Mastering Flexible Website Building in 2026 | Arif AI Automation Hub",
+  title: "WordPress & CMS: Mastering Flexible Website Building in 2026",
   description:
     "Master WordPress development with custom themes, plugins, performance optimization, and multi-site management for scalable, maintainable web solutions.",
 };
@@ -25,7 +25,7 @@ export default function BlogPost() {
         <div className="mb-10">
           <span
             className="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4"
-            style={{ background: "rgba(59,134,245,0.1)", color: "#3b82f6" }}
+            style={{ background: "var(--hero-glow1)", color: "var(--electric-blue)" }}
           >
             Web Development
           </span>
@@ -40,7 +40,7 @@ export default function BlogPost() {
             <span>·</span>
             <span>9 min read</span>
             <span>·</span>
-            <span>By <strong style={{ color: "var(--text-primary)" }}>Arif AI Automation Hub</strong></span>
+            <span>By <strong style={{ color: "var(--text-primary)" }}>3AH</strong></span>
           </div>
         </div>
 

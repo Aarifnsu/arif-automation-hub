@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import Brand from "./Brand";
 import PaymentPolicy from "./PaymentPolicy";
 import { marketplaces } from "@/data/marketplaces";
 
@@ -125,25 +126,20 @@ export default function Footer() {
           <div className="mb-2 md:mb-0">
             <div className="flex items-center gap-2.5 mb-4">
               <Image
-                src="/images/arif-automation-hub-icon-transparent.webp"
-                alt="Arif AI Automation Hub"
+                src="/images/3ah-icon.webp"
+                alt=""
                 width={40}
                 height={40}
                 className="rounded-[10px]"
               />
-              <span
-                className="font-display font-bold text-xl"
-                style={{ color: "var(--text-primary)" }}
-              >
-                Arif <span className="gradient-text">AI Automation Hub</span>
-              </span>
+              <Brand className="text-4xl" />
             </div>
             <p
               className="text-sm leading-relaxed mb-4"
               style={{ color: "var(--text-secondary)" }}
             >
-              Empowering businesses with AI-driven automation, stunning web
-              solutions, and data-driven growth strategies.
+              3AH stands for Arif AI Automation Hub. One team for your store,
+              website, brand, and search rankings.
             </p>
             <div className="flex gap-3 flex-wrap">
               {socials.map((s) => (
@@ -255,8 +251,7 @@ export default function Footer() {
           style={{ borderTop: "1px solid var(--card-border)" }}
         >
           <p className="text-sm" style={{ color: "var(--text-muted)" }}>
-            © {new Date().getFullYear()} Arif AI Automation Hub. All rights
-            reserved.
+            © {new Date().getFullYear()} 3AH. All rights reserved.
           </p>
           <div className="flex gap-6">
             {[

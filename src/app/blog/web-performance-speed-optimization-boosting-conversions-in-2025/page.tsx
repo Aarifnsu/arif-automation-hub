@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Web Performance & Speed Optimization: Boosting Conversions in 2026 | Arif AI Automation Hub",
+  title: "Web Performance & Speed Optimization: Boosting Conversions in 2026",
   description:
     "Optimize website speed and performance to improve user experience, conversion rates, and Google rankings through technical optimization and best practices.",
 };
@@ -25,7 +25,7 @@ export default function BlogPost() {
         <div className="mb-10">
           <span
             className="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4"
-            style={{ background: "rgba(8,145,178,0.1)", color: "#0891b2" }}
+            style={{ background: "var(--hero-glow1)", color: "var(--electric-blue)" }}
           >
             Web Development
           </span>
@@ -40,7 +40,7 @@ export default function BlogPost() {
             <span>·</span>
             <span>7 min read</span>
             <span>·</span>
-            <span>By <strong style={{ color: "var(--text-primary)" }}>Arif AI Automation Hub</strong></span>
+            <span>By <strong style={{ color: "var(--text-primary)" }}>3AH</strong></span>
           </div>
         </div>
 

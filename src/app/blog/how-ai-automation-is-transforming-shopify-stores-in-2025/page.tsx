@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "How AI Automation Is Transforming Shopify Stores in 2026 | Arif AI Automation Hub",
+  title: "How AI Automation Is Transforming Shopify Stores in 2026",
   description:
     "Discover how AI-powered tools like custom chatbots, automated workflows, and smart product recommendations are helping Shopify store owners boost revenue.",
 };
@@ -25,7 +25,7 @@ export default function BlogPost() {
         <div className="mb-10">
           <span
             className="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4"
-            style={{ background: "rgba(37,99,235,0.1)", color: "#2563eb" }}
+            style={{ background: "var(--hero-glow1)", color: "var(--electric-blue)" }}
           >
             AI Automation
           </span>
@@ -41,7 +41,7 @@ export default function BlogPost() {
             <span>·</span>
             <span>5 min read</span>
             <span>·</span>
-            <span>By <strong style={{ color: "var(--text-primary)" }}>Arif AI Automation Hub</strong></span>
+            <span>By <strong style={{ color: "var(--text-primary)" }}>3AH</strong></span>
           </div>
         </div>
 
@@ -131,7 +131,7 @@ export default function BlogPost() {
             the key is to start.
           </p>
           <p>
-            At Arif AI Automation Hub, we specialize in building custom AI solutions for
+            At 3AH, we specialize in building custom AI solutions for
             Shopify store owners who want to scale without burning out. If you&apos;re ready to
             see what&apos;s possible, let&apos;s talk.
           </p>

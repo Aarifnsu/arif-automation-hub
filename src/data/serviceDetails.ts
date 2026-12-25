@@ -34,7 +34,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Shopify Solutions",
     tagline: "Build Your Dream Store with Shopify",
     icon: "🛍️",
-    gradient: "linear-gradient(135deg, #16a34a, #22c55e)",
+    gradient: "linear-gradient(135deg, #1d4ed8, #2563eb)",
     description:
       "We build high-converting, visually stunning Shopify stores that turn visitors into loyal customers. From custom themes to app integrations, we handle everything.",
     features: [
@@ -454,7 +454,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "Design & Branding",
     tagline: "Designs That Tell Your Story",
     icon: "🎨",
-    gradient: "linear-gradient(135deg, #c026d3, #d946ef)",
+    gradient: "linear-gradient(135deg, #1e40af, #0891b2)",
     description:
       "From brand identity to UI/UX design, we create visually stunning designs that communicate your brand message and captivate your audience.",
     features: [
@@ -594,7 +594,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "SEO & Analytics",
     tagline: "Rank Higher, Grow Faster",
     icon: "📊",
-    gradient: "linear-gradient(135deg, #ea580c, #f97316)",
+    gradient: "linear-gradient(135deg, #0369a1, #0891b2)",
     description:
       "Data-driven SEO strategies that boost your search rankings, drive organic traffic, and provide actionable insights for sustainable business growth.",
     features: [
@@ -733,7 +733,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     title: "App Development",
     tagline: "Apps That Users Love",
     icon: "📱",
-    gradient: "linear-gradient(135deg, #7c3aed, #8b5cf6)",
+    gradient: "linear-gradient(135deg, #155e75, #0891b2)",
     description:
       "We build native and cross-platform mobile applications that deliver exceptional user experiences, from concept to App Store launch.",
     features: [

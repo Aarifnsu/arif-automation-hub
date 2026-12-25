@@ -1,16 +1,32 @@
 "use client";
 
 import { useState } from "react";
+import { sendForm } from "@/lib/sendForm";
 
 export default function NewsletterSignup() {
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState(false);
 
-  const handleSubscribe = (e: React.FormEvent) => {
+  const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Newsletter subscription:", email);
-    setSubscribed(true);
-    setEmail("");
+    if (sending) return;
+    setSending(true);
+    setError(false);
+    try {
+      await sendForm({
+        email,
+        source: "3AH blog newsletter form",
+        _subject: "New newsletter signup — 3AH",
+      });
+      setSubscribed(true);
+      setEmail("");
+    } catch {
+      setError(true);
+    } finally {
+      setSending(false);
+    }
   };
 
   if (subscribed) {
@@ -34,6 +50,7 @@ export default function NewsletterSignup() {
     <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-3">
       <input
         type="email"
+        aria-label="Email address"
         required
         value={email}
         onChange={(e) => setEmail(e.target.value)}
@@ -47,6 +64,7 @@ export default function NewsletterSignup() {
       />
       <button
         type="submit"
+        disabled={sending}
         className="px-6 py-3.5 rounded-xl text-sm font-semibold text-white cursor-pointer transition-all duration-300 hover:-translate-y-0.5 shrink-0"
         style={{
           background: "var(--gradient-blue)",
@@ -54,8 +72,13 @@ export default function NewsletterSignup() {
           border: "none",
         }}
       >
-        Subscribe
+        {sending ? "Sending..." : "Subscribe"}
       </button>
+      {error && (
+        <p role="alert" className="text-sm self-center" style={{ color: "#f87171" }}>
+          Could not subscribe. Please try again.
+        </p>
+      )}
     </form>
   );
 }

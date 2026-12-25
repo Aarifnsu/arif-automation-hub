@@ -29,7 +29,7 @@ export default function ServicesSection() {
           className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
           style={{ color: "var(--neon-cyan)" }}
         >
-          Our Services
+          3AH Services
         </span>
         <h2
           className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.2] mb-4"
@@ -63,7 +63,7 @@ export default function ServicesSection() {
             {card.badge && (
               <span
                 className="absolute top-4 right-4 z-10 text-[11px] font-semibold px-2.5 py-1 rounded-full"
-                style={{ background: "rgba(37, 99, 235, 0.12)", color: "var(--electric-blue)", border: "1px solid rgba(37, 99, 235, 0.3)" }}
+                style={{ background: "#0c1a32", color: "#a5f3fc", border: "1px solid #1f3761" }}
               >
                 {card.badge}
               </span>
@@ -75,12 +75,21 @@ export default function ServicesSection() {
               style={{ background: "var(--gradient-blue)" }}
             />
 
-            <div
-              className="w-14 h-14 rounded-[14px] flex items-center justify-center mb-5"
-              style={{ background: "rgba(37, 99, 235, 0.1)" }}
-            >
-              <Image src={serviceImages[card.icon] || "/images/arif-automation-hub-icon-transparent.webp"} alt={card.title} width={48} height={48} className="rounded-lg" />
+            <div className="-mx-6 md:-mx-8 -mt-6 md:-mt-8 mb-6 h-44 overflow-hidden">
+              <Image
+                src={serviceImages[card.icon] || "/images/arif-automation-hub-icon-transparent.webp"}
+                alt=""
+                width={640}
+                height={360}
+                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
             </div>
+            <span
+              className="block font-display text-sm font-semibold mb-1.5"
+              style={{ color: "var(--neon-cyan)" }}
+            >
+              {card.brandName}
+            </span>
 
             <h3
               className="font-display text-xl font-semibold mb-3"

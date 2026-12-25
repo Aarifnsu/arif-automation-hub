@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "SEO & Analytics: Mastering Visibility in 2026 | Arif AI Automation Hub",
+  title: "SEO & Analytics: Mastering Visibility in 2026",
   description:
     "Master search engine optimization with technical SEO, keyword research, on-page optimization, analytics setup, and performance tracking for sustainable growth.",
 };
@@ -25,7 +25,7 @@ export default function BlogPost() {
         <div className="mb-10">
           <span
             className="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4"
-            style={{ background: "rgba(37,99,235,0.1)", color: "#2563eb" }}
+            style={{ background: "var(--hero-glow1)", color: "var(--electric-blue)" }}
           >
             SEO & Analytics
           </span>
@@ -40,7 +40,7 @@ export default function BlogPost() {
             <span>·</span>
             <span>7 min read</span>
             <span>·</span>
-            <span>By <strong style={{ color: "var(--text-primary)" }}>Arif AI Automation Hub</strong></span>
+            <span>By <strong style={{ color: "var(--text-primary)" }}>3AH</strong></span>
           </div>
         </div>
 

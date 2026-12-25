@@ -6,7 +6,7 @@ import PaymentPolicy from "@/components/PaymentPolicy";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with Arif AI Automation Hub. Let's discuss your project and how we can help your business grow with AI-powered solutions.",
+    "Get in touch with 3AH. Let's discuss your project and how we can help your business grow with AI-powered solutions.",
 };
 
 export default function ContactPage() {
@@ -32,7 +32,7 @@ export default function ContactPage() {
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}
           >
-            Get In <span className="gradient-text">Touch</span>
+            Talk to <span className="gradient-text">3AH</span>
           </h1>
           <p
             className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"

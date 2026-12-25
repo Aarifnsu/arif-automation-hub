@@ -6,7 +6,6 @@ import AnnouncementBar from "@/components/AnnouncementBar";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
-import MobileStickyContact from "@/components/MobileStickyContact";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 const inter = Inter({
@@ -21,30 +20,50 @@ const spaceGrotesk = Space_Grotesk({
   weight: ["400", "500", "600", "700"],
 });
 
+const siteUrl = "https://arifaiautomationhub.com";
+const siteTitle = "3AH | Arif AI Automation Hub";
+const siteDescription =
+  "3AH (Arif AI Automation Hub) builds Shopify stores, websites, brands and SEO that help businesses grow online. Start with a free website audit.";
+
 export const metadata: Metadata = {
-  title: {
-    default: "Arif AI Automation Hub | AI-Powered Business Solutions",
-    template: "%s | Arif AI Automation Hub",
-  },
-  description:
-    "Transform your business with AI automation, Shopify solutions, web development, SEO, and branding services. Expert team delivering results worldwide.",
+  metadataBase: new URL(siteUrl),
+  title: { default: siteTitle, template: "%s | 3AH" },
+  description: siteDescription,
+  applicationName: "3AH",
   keywords: [
-    "AI automation",
+    "3AH",
+    "Arif AI Automation Hub",
     "Shopify development",
+    "AI automation",
     "web development",
     "SEO",
     "branding",
     "business automation",
-    "GoHighLevel",
-    "CRM",
   ],
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.png", type: "image/png", sizes: "32x32" },
-    ],
-    apple: "/apple-icon.png",
+  alternates: { canonical: "./" },
+  openGraph: {
+    type: "website",
+    siteName: "3AH",
+    title: siteTitle,
+    description: siteDescription,
+    url: "./",
+    images: [{ url: "/og-3ah.png", width: 1200, height: 630, alt: "3AH, Arif AI Automation Hub" }],
   },
+  twitter: { card: "summary_large_image", images: ["/og-3ah.png"] },
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "3AH",
+  alternateName: ["Arif AI Automation Hub", "Triple-A Hub"],
+  url: siteUrl,
+  logo: `${siteUrl}/icon.png`,
+  email: "arif.frelance@gmail.com",
+  sameAs: [
+    "https://www.facebook.com/Arifautomationhub",
+    "https://www.linkedin.com/company/arifautomationhub/",
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -61,6 +80,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             __html: `document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');`,
           }}
         />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
       </head>
       <body className="min-h-screen flex flex-col">
         <ThemeProvider>
@@ -69,7 +92,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main className="flex-1">{children}</main>
           <Footer />
           <ScrollToTop />
-          <MobileStickyContact />
           <WhatsAppFloat />
         </ThemeProvider>
       </body>

@@ -5,7 +5,7 @@ import NewsletterSignup from "@/components/NewsletterSignup";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Insights, guides, and updates on AI automation, Shopify development, SEO, and digital growth strategies from Arif AI Automation Hub.",
+    "Insights, guides, and updates on AI automation, Shopify development, SEO, and digital growth strategies from 3AH.",
 };
 
 const blogPosts = [
@@ -15,7 +15,6 @@ const blogPosts = [
     excerpt:
       "Discover how AI-powered tools like custom chatbots, automated workflows, and smart product recommendations are helping Shopify store owners boost revenue and save hours every week.",
     category: "AI Automation",
-    categoryColor: "#2563eb",
     date: "October 10, 2026",
     readTime: "5 min read",
     gradient: "linear-gradient(135deg, #2563eb, #06b6d4)",
@@ -26,7 +25,6 @@ const blogPosts = [
     excerpt:
       "Master AI automation with GoHighLevel, custom AI agents, CRM automation, chatbots, and workflow automation to streamline your business operations and scale without burnout.",
     category: "AI Automation",
-    categoryColor: "#2563eb",
     date: "October 10, 2026",
     readTime: "9 min read",
     gradient: "linear-gradient(135deg, #2563eb, #3b82f6)",
@@ -37,10 +35,9 @@ const blogPosts = [
     excerpt:
       "Build high-converting Shopify stores with custom development, theme customization, app integration, and performance optimization to maximize revenue and customer satisfaction.",
     category: "Shopify",
-    categoryColor: "#16a34a",
     date: "October 10, 2026",
     readTime: "7 min read",
-    gradient: "linear-gradient(135deg, #16a34a, #22c55e)",
+    gradient: "linear-gradient(135deg, #1d4ed8, #2563eb)",
   },
   {
     slug: "web-app-development-building-digital-solutions-in-2025",
@@ -48,7 +45,6 @@ const blogPosts = [
     excerpt:
       "From WordPress to React.js, Laravel to Node.js APIs, and full-stack solutions — learn how modern web and app development transforms your business.",
     category: "Web Development",
-    categoryColor: "#0891b2",
     date: "October 10, 2026",
     readTime: "8 min read",
     gradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
@@ -59,10 +55,9 @@ const blogPosts = [
     excerpt:
       "Build a compelling brand identity with professional logo design, UI/UX design, social media graphics, and print materials that stand out and convert.",
     category: "Design",
-    categoryColor: "#c026d3",
     date: "October 10, 2026",
     readTime: "7 min read",
-    gradient: "linear-gradient(135deg, #c026d3, #d946ef)",
+    gradient: "linear-gradient(135deg, #1e40af, #0891b2)",
   },
   {
     slug: "seo-and-analytics-mastering-visibility-in-2025",
@@ -70,10 +65,9 @@ const blogPosts = [
     excerpt:
       "Master search engine optimization with technical SEO, keyword research, on-page optimization, analytics setup, and performance tracking for sustainable growth.",
     category: "SEO",
-    categoryColor: "#ea580c",
     date: "October 10, 2026",
     readTime: "7 min read",
-    gradient: "linear-gradient(135deg, #ea580c, #f97316)",
+    gradient: "linear-gradient(135deg, #0369a1, #0891b2)",
   },
   {
     slug: "app-development-building-scalable-mobile-solutions-in-2025",
@@ -81,10 +75,9 @@ const blogPosts = [
     excerpt:
       "Develop iOS and Android apps with professional design, cross-platform solutions, and long-term maintenance for sustained performance and growth.",
     category: "App Development",
-    categoryColor: "#7c3aed",
     date: "October 10, 2026",
     readTime: "8 min read",
-    gradient: "linear-gradient(135deg, #7c3aed, #8b5cf6)",
+    gradient: "linear-gradient(135deg, #155e75, #0891b2)",
   },
   {
     slug: "wordpress-cms-mastering-flexible-website-building-in-2025",
@@ -92,7 +85,6 @@ const blogPosts = [
     excerpt:
       "Master WordPress development with custom themes, plugins, performance optimization, and multi-site management for scalable, maintainable web solutions.",
     category: "Web Development",
-    categoryColor: "#0891b2",
     date: "October 10, 2026",
     readTime: "9 min read",
     gradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
@@ -103,10 +95,39 @@ const blogPosts = [
     excerpt:
       "Master GoHighLevel platform for client management, marketing automation, pipeline tracking, and business growth without the overhead.",
     category: "AI Automation",
-    categoryColor: "#2563eb",
     date: "October 10, 2026",
     readTime: "8 min read",
     gradient: "linear-gradient(135deg, #2563eb, #3b82f6)",
+  },
+  {
+    slug: "content-marketing-building-authority-and-driving-traffic-in-2025",
+    title: "Content Marketing: Building Authority and Driving Traffic in 2026",
+    excerpt:
+      "Master content marketing to build brand authority, attract organic traffic, and establish your business as an industry leader through strategic content.",
+    category: "SEO",
+    date: "October 10, 2026",
+    readTime: "8 min read",
+    gradient: "linear-gradient(135deg, #0369a1, #0891b2)",
+  },
+  {
+    slug: "ecommerce-strategy-lead-generation-scaling-sales-pipeline-in-2025",
+    title: "E-commerce Strategy & Lead Generation: Scaling Your Sales Pipeline in 2026",
+    excerpt:
+      "Master e-commerce fundamentals and lead generation strategies to build scalable, profitable online businesses with proven conversion tactics.",
+    category: "Shopify",
+    date: "October 10, 2026",
+    readTime: "9 min read",
+    gradient: "linear-gradient(135deg, #1d4ed8, #2563eb)",
+  },
+  {
+    slug: "web-performance-speed-optimization-boosting-conversions-in-2025",
+    title: "Web Performance & Speed Optimization: Boosting Conversions in 2026",
+    excerpt:
+      "Optimize website speed and performance to improve user experience, conversion rates, and Google rankings through technical optimization and best practices.",
+    category: "Web Development",
+    date: "October 10, 2026",
+    readTime: "7 min read",
+    gradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
   },
 ];
 
@@ -144,7 +165,7 @@ export default function BlogPage() {
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}
           >
-            Our <span className="gradient-text">Blog</span>
+            The 3AH <span className="gradient-text">Blog</span>
           </h1>
           <p
             className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
@@ -180,8 +201,8 @@ export default function BlogPage() {
                     <span
                       className="text-xs font-semibold px-3 py-1 rounded-full"
                       style={{
-                        background: `${post.categoryColor}18`,
-                        color: post.categoryColor,
+                        background: "var(--hero-glow1)",
+                        color: "var(--electric-blue)",
                       }}
                     >
                       {post.category}

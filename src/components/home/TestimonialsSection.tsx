@@ -71,7 +71,7 @@ export default function TestimonialsSection() {
             {/* Stars */}
             <div
               className="text-base mb-4 tracking-[2px]"
-              style={{ color: "#f59e0b" }}
+              style={{ color: "var(--neon-cyan)" }}
             >
               ★★★★★
             </div>

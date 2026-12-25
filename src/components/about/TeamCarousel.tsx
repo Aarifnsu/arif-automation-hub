@@ -102,7 +102,7 @@ export default function TeamCarousel() {
         {/* Right arrow */}
         <button
           onClick={next}
-          className="absolute right-[-20px] top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110"
+          className="absolute right-[-12px] top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110"
           style={{
             background: "var(--bg-card)",
             border: "1px solid var(--card-border)",

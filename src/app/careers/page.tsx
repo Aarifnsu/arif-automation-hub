@@ -5,7 +5,7 @@ import JobFilter from "@/components/JobFilter";
 export const metadata: Metadata = {
   title: "Careers",
   description:
-    "Join Arif AI Automation Hub and build the future of AI-powered business solutions. Explore open roles in development, design, SEO, and automation.",
+    "Join 3AH and build the future of AI-powered business solutions. Explore open roles in development, design, SEO, and automation.",
 };
 
 const benefits = [
@@ -85,7 +85,7 @@ export default function CareersPage() {
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}
           >
-            Join Our <span className="gradient-text">Team</span>
+            Join <span className="gradient-text">3AH</span>
           </h1>
           <p
             className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"

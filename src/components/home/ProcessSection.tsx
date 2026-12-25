@@ -36,7 +36,7 @@ export default function ProcessSection() {
           className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
           style={{ color: "var(--neon-cyan)" }}
         >
-          Our Process
+          The 3AH Process
         </span>
         <h2
           className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.2] mb-4"

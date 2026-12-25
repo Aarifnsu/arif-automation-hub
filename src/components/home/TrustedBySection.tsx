@@ -140,23 +140,7 @@ export default function TrustedBySection() {
         </p>
 
         {/* Marquee container */}
-        <div className="relative">
-          {/* Fade edges */}
-          <div
-            className="pointer-events-none absolute inset-y-0 left-0 w-16 md:w-24 z-10"
-            style={{
-              background:
-                "linear-gradient(to right, var(--bg-secondary), transparent)",
-            }}
-          />
-          <div
-            className="pointer-events-none absolute inset-y-0 right-0 w-16 md:w-24 z-10"
-            style={{
-              background:
-                "linear-gradient(to left, var(--bg-secondary), transparent)",
-            }}
-          />
-
+        <div className="marquee-mask">
           {/* Scrolling track */}
           <div
             className="flex items-center marquee-track"

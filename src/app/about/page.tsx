@@ -3,12 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { teamMembers } from "@/data/team";
 import { marketplaces } from "@/data/marketplaces";
+import BrandMeaning from "@/components/BrandMeaning";
 import TeamCarousel from "@/components/about/TeamCarousel";
 
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Arif AI Automation Hub — our mission, team, and values driving AI-powered business solutions worldwide.",
+    "Learn about 3AH (Arif AI Automation Hub): our mission, team, and values driving AI-powered business solutions worldwide.",
 };
 
 const stats = [
@@ -113,17 +114,37 @@ export default function AboutPage() {
           <h1
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6 gradient-text"
           >
-            AI Automation Hub
+            Meet 3AH
           </h1>
           <p
             className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
             style={{ color: "var(--text-secondary)" }}
           >
-            We are a global digital services team specializing in AI automation,
+            3AH is a global digital services team specializing in AI automation,
             Shopify development, web solutions, and brand design. Our mission is
             to help businesses automate, scale, and thrive in the digital
             economy.
           </p>
+        </div>
+      </section>
+
+      {/* What the name means */}
+      <section className="section px-4" style={{ background: "var(--bg-primary)" }}>
+        <div className="max-w-[1120px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center">
+          <div>
+            <h2
+              className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.15] mb-4"
+              style={{ color: "var(--text-primary)" }}
+            >
+              Three A&apos;s and a Hub
+            </h2>
+            <p className="text-base md:text-lg leading-relaxed" style={{ color: "var(--text-secondary)" }}>
+              Our full name is Arif AI Automation Hub. Clients needed something
+              quicker to say, so we shortened it: three words that start with A,
+              then Hub. Same team, same website, easier to remember.
+            </p>
+          </div>
+          <BrandMeaning />
         </div>
       </section>
 

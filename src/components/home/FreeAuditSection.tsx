@@ -66,14 +66,14 @@ export default function FreeAuditSection() {
           }}
         >
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
-          Limited Time Offer
+          100% Free, No Commitment
         </div>
 
         <h2
           className="font-display text-[clamp(28px,4vw,42px)] font-bold mb-4"
           style={{ color: "var(--text-primary)" }}
         >
-          Get Your{" "}
+          Get Your 3AH{" "}
           <span
             style={{
               background: "var(--gradient-glow)",

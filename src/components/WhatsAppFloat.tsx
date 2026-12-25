@@ -1,13 +1,13 @@
 export default function WhatsAppFloat() {
   return (
     <a
-      href="https://wa.me/8801759145811?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project%20with%20Arif%20Automation%20Hub"
+      href="https://wa.me/8801759145811?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project%20with%203AH"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat on WhatsApp"
+      aria-label="Chat with 3AH on WhatsApp"
       className="fixed z-50 flex items-center justify-center transition-transform duration-300 hover:scale-110"
       style={{
-        bottom: "95px",
+        bottom: "58px",
         right: "18px",
         width: "56px",
         height: "56px",

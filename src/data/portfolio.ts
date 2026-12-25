@@ -53,7 +53,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "shopify",
     tag: "Shopify",
     icon: "👗",
-    gradient: "linear-gradient(135deg, #1a1a2e, #e94560)",
+    gradient: "linear-gradient(135deg, #0a1529, #0891b2)",
     shortDesc:
       "Premium skincare and wellness store with custom Shopify design and customer experience optimization.",
     challenge:
@@ -103,7 +103,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "cms",
     tag: "WordPress",
     icon: "🚗",
-    gradient: "linear-gradient(135deg, #1e1b4b, #7c3aed)",
+    gradient: "linear-gradient(135deg, #0f1f3a, #2563eb)",
     shortDesc:
       "Automotive import business website with inventory showcase and lead generation system.",
     challenge:
@@ -152,7 +152,7 @@ export const portfolioProjects: PortfolioProject[] = [
     category: "design",
     tag: "Design & Branding",
     icon: "🎨",
-    gradient: "linear-gradient(135deg, #0d1117, #c026d3)",
+    gradient: "linear-gradient(135deg, #0a1529, #2563eb)",
     shortDesc:
       "Complete brand identity design including logo, brand guidelines, and marketing materials.",
     challenge:

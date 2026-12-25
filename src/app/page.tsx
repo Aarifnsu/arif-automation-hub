@@ -13,9 +13,9 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <TrustBar />
       <TrustedBySection />
       <ServicesSection />
-      <TrustBar />
       <WhyUsSection />
       <PortfolioSection />
       <ProcessSection />

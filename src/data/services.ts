@@ -8,7 +8,7 @@ export interface ServiceCategory {
 export const serviceCategories: ServiceCategory[] = [
   {
     title: "Shopify Solutions",
-    gradient: "linear-gradient(135deg, #16a34a, #22c55e)",
+    gradient: "linear-gradient(135deg, #1d4ed8, #2563eb)",
     links: [
       { label: "Custom Store Development", href: "/services/shopify" },
       { label: "App Integration", href: "/services/shopify" },
@@ -18,7 +18,7 @@ export const serviceCategories: ServiceCategory[] = [
   },
   {
     title: "AI & Business Automation",
-    gradient: "linear-gradient(135deg, #2563eb, #3b82f6)",
+    gradient: "linear-gradient(135deg, #1e40af, #0369a1)",
     badge: "Upcoming",
     links: [
       { label: "Custom AI Agents", href: "/services/ai-automation" },
@@ -29,7 +29,7 @@ export const serviceCategories: ServiceCategory[] = [
   },
   {
     title: "Web & App Development",
-    gradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
+    gradient: "linear-gradient(135deg, #075985, #0277b5)",
     links: [
       { label: "WordPress Development", href: "/services/web-development" },
       { label: "React.js / Next.js Apps", href: "/services/web-development" },
@@ -39,7 +39,7 @@ export const serviceCategories: ServiceCategory[] = [
   },
   {
     title: "Design & Branding",
-    gradient: "linear-gradient(135deg, #c026d3, #d946ef)",
+    gradient: "linear-gradient(135deg, #1d4ed8, #0277b5)",
     links: [
       { label: "Brand Identity Design", href: "/services/design-branding" },
       { label: "UI/UX Design", href: "/services/design-branding" },
@@ -49,7 +49,7 @@ export const serviceCategories: ServiceCategory[] = [
   },
   {
     title: "SEO & Analytics",
-    gradient: "linear-gradient(135deg, #ea580c, #f97316)",
+    gradient: "linear-gradient(135deg, #1e40af, #2563eb)",
     links: [
       { label: "Technical SEO Audit", href: "/services/seo-analytics" },
       { label: "Keyword Research", href: "/services/seo-analytics" },
@@ -59,7 +59,7 @@ export const serviceCategories: ServiceCategory[] = [
   },
   {
     title: "App Development",
-    gradient: "linear-gradient(135deg, #7c3aed, #8b5cf6)",
+    gradient: "linear-gradient(135deg, #155e75, #0e7490)",
     links: [
       { label: "Android Development", href: "/services/app-development" },
       { label: "iOS Development", href: "/services/app-development" },
@@ -72,6 +72,7 @@ export const serviceCategories: ServiceCategory[] = [
 export interface ServiceCard {
   icon: string;
   title: string;
+  brandName: string;
   description: string;
   features: string[];
   href: string;
@@ -82,6 +83,7 @@ export const serviceCards: ServiceCard[] = [
   {
     icon: "🛍️",
     title: "Shopify Solutions",
+    brandName: "3AH Store",
     description:
       "Custom Shopify stores that convert visitors into loyal customers with stunning designs and seamless functionality.",
     features: [
@@ -95,6 +97,7 @@ export const serviceCards: ServiceCard[] = [
   {
     icon: "🤖",
     title: "AI & Business Automation",
+    brandName: "3AH AI",
     description:
       "Streamline operations with intelligent automation, custom AI agents, RAG systems, and CRM integrations that work 24/7.",
     features: [
@@ -109,6 +112,7 @@ export const serviceCards: ServiceCard[] = [
   {
     icon: "💻",
     title: "Web & App Development",
+    brandName: "3AH Web",
     description:
       "Full-stack web solutions from WordPress to React/Next.js apps, PHP/Laravel backends, and REST APIs — built for performance and scalability.",
     features: [
@@ -122,6 +126,7 @@ export const serviceCards: ServiceCard[] = [
   {
     icon: "🎨",
     title: "Design & Branding",
+    brandName: "3AH Design",
     description:
       "Eye-catching brand identities and UI/UX designs that make your business stand out from the competition.",
     features: [
@@ -135,6 +140,7 @@ export const serviceCards: ServiceCard[] = [
   {
     icon: "📊",
     title: "SEO & Analytics",
+    brandName: "3AH Rank",
     description:
       "Data-driven SEO strategies and analytics setup to boost your online visibility and track growth.",
     features: [
@@ -148,6 +154,7 @@ export const serviceCards: ServiceCard[] = [
   {
     icon: "📱",
     title: "App Development",
+    brandName: "3AH App",
     description:
       "Native and cross-platform mobile applications that deliver exceptional user experiences on every device.",
     features: [

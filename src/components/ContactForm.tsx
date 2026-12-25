@@ -2,10 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
+import { sendForm } from "@/lib/sendForm";
 import { serviceCards } from "@/data/services";
-
-const FORM_ENDPOINT =
-  "https://formsubmit.co/ajax/15f404213a793c0c10041d40364f3c9f";
 
 const budgetRanges = [
   "Under $500",
@@ -48,29 +46,19 @@ export default function ContactForm() {
     setSending(true);
     setError("");
     try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
+      await sendForm({
           name: form.name,
           email: form.email,
           phone: form.phone || "-",
           service: form.service || "-",
           budget: form.budget || "-",
           message: form.message,
-          source: "Arif AI Automation Hub website (arif-automation-hub.pages.dev/contact)",
-          _subject: `New inquiry — Arif AI Automation Hub — ${form.name}`,
+          source: "3AH website (arifaiautomationhub.com/contact)",
+          _subject: `New inquiry — 3AH — ${form.name}`,
           _replyto: form.email,
-          _template: "table",
-          _captcha: "false",
           _autoresponse:
-            "Thank you for reaching out to Arif AI Automation Hub! We have received your message and our team will contact you soon, usually within 24 hours.",
-        }),
+            "Thank you for reaching out to 3AH (Arif AI Automation Hub)! We have received your message and our team will contact you soon, usually within 24 hours.",
       });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== "true") {
-        throw new Error(data.message || "Request failed");
-      }
       setSubmitted(true);
     } catch {
       setError(

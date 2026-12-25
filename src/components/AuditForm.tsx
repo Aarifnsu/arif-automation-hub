@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { sendForm } from "@/lib/sendForm";
 
 const helpOptions = [
   { id: "speed", label: "Speed & Performance" },
@@ -12,6 +13,8 @@ const helpOptions = [
 
 export default function AuditForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -28,10 +31,33 @@ export default function AuditForm() {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Audit request submitted:", form);
-    setSubmitted(true);
+    if (sending) return;
+    setSending(true);
+    setError("");
+    try {
+      await sendForm({
+        name: form.name,
+        email: form.email,
+        website: form.website,
+        help_with:
+          helpOptions
+            .filter((o) => form.helpWith.includes(o.id))
+            .map((o) => o.label)
+            .join(", ") || "-",
+        source: "3AH website (arifaiautomationhub.com/free-audit)",
+        _subject: `Free audit request — 3AH — ${form.name}`,
+        _replyto: form.email,
+      });
+      setSubmitted(true);
+    } catch {
+      setError(
+        "Sorry, your request could not be sent. Please try again or email us at arif.frelance@gmail.com."
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   if (submitted) {
@@ -154,16 +180,23 @@ export default function AuditForm() {
         </div>
       </div>
 
+      {error && (
+        <p role="alert" className="text-sm" style={{ color: "#f87171" }}>
+          {error}
+        </p>
+      )}
+
       <button
         type="submit"
-        className="w-full px-8 py-4 rounded-xl text-base font-semibold text-white cursor-pointer transition-all duration-300 hover:-translate-y-0.5"
+        disabled={sending}
+        className="disabled:opacity-60 disabled:cursor-wait w-full px-8 py-4 rounded-xl text-base font-semibold text-white cursor-pointer transition-all duration-300 hover:-translate-y-0.5"
         style={{
           background: "var(--gradient-blue)",
           boxShadow: "0 4px 20px var(--shadow-glow)",
           border: "none",
         }}
       >
-        Get My Free Audit →
+        {sending ? "Sending..." : "Get My Free Audit →"}
       </button>
     </form>
   );
