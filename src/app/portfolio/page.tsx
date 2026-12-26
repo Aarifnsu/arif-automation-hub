@@ -31,7 +31,7 @@ export default function PortfolioPage() {
           />
         </div>
 
-        <div className="page-wrap relative z-10">
+        <div className="page-wrap relative z-10 page-head">
           <span
             className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}

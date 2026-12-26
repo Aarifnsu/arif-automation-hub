@@ -104,7 +104,7 @@ export default function AboutPage() {
           />
         </div>
 
-        <div className="page-wrap relative z-10">
+        <div className="page-wrap relative z-10 page-head">
           <span
             className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}
@@ -131,9 +131,9 @@ export default function AboutPage() {
       {/* What the name means */}
       <section className="section px-4" style={{ background: "var(--bg-primary)" }}>
         <div className="page-wrap">
-          <div className="max-w-[680px] mb-8 md:mb-10">
+          <div className="page-head mb-8 md:mb-10">
             <h2 className="home-h2">Three A&apos;s and a Hub</h2>
-            <p className="home-lead mt-4">
+            <p className="home-lead mt-4 lg:mt-0">
               Our full name is Arif AI Automation Hub. Clients needed something
               quicker to say, so we shortened it: three words that start with A,
               then Hub. Same team, same website, easier to remember.

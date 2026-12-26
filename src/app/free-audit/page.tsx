@@ -65,7 +65,7 @@ export default function FreeAuditPage() {
             }}
           />
         </div>
-        <div className="page-wrap relative z-10">
+        <div className="page-wrap relative z-10 page-head">
           <div
             className="inline-flex items-center gap-2 rounded-full text-sm font-semibold mb-6"
             style={{

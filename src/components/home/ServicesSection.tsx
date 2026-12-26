@@ -7,9 +7,9 @@ export default function ServicesSection() {
   return (
     <section className="section px-4" style={{ background: "var(--page)" }}>
       <div className="page-wrap">
-        <div className="max-w-[640px] mb-8 md:mb-10">
+        <div className="page-head mb-8 md:mb-10">
           <h2 className="home-h2">Everything You Need to Dominate Online</h2>
-          <p className="home-lead mt-4">
+          <p className="home-lead mt-4 lg:mt-0">
             From custom Shopify stores to AI-powered automation, we deliver
             end-to-end digital solutions that transform your business.
           </p>

@@ -263,58 +263,58 @@ body {
    halves its top padding so two paddings never stack into a big gap. */
 @layer components {
   .section {
-    padding-block: 40px;
+    padding-block: calc(40px / var(--ui-scale));
   }
   .section-sm {
-    padding-block: 28px;
+    padding-block: calc(28px / var(--ui-scale));
   }
   .section-hero {
-    padding-top: 48px;
-    padding-bottom: 40px;
+    padding-top: calc(48px / var(--ui-scale));
+    padding-bottom: calc(40px / var(--ui-scale));
   }
   .section-hero + .section,
   .section-hero + .section-sm {
-    padding-top: 20px;
+    padding-top: calc(20px / var(--ui-scale));
   }
   .section-head {
-    margin-bottom: 32px;
+    margin-bottom: calc(32px / var(--ui-scale));
   }
   @media (min-width: 768px) {
     .section {
-      padding-block: 56px;
+      padding-block: calc(56px / var(--ui-scale));
     }
     .section-sm {
-      padding-block: 36px;
+      padding-block: calc(36px / var(--ui-scale));
     }
     .section-hero {
-      padding-top: 64px;
-      padding-bottom: 56px;
+      padding-top: calc(64px / var(--ui-scale));
+      padding-bottom: calc(56px / var(--ui-scale));
     }
     .section-hero + .section,
     .section-hero + .section-sm {
-      padding-top: 28px;
+      padding-top: calc(28px / var(--ui-scale));
     }
     .section-head {
-      margin-bottom: 40px;
+      margin-bottom: calc(40px / var(--ui-scale));
     }
   }
   @media (min-width: 1024px) {
     .section {
-      padding-block: 72px;
+      padding-block: calc(72px / var(--ui-scale));
     }
     .section-sm {
-      padding-block: 44px;
+      padding-block: calc(44px / var(--ui-scale));
     }
     .section-hero {
-      padding-top: 80px;
-      padding-bottom: 72px;
+      padding-top: calc(80px / var(--ui-scale));
+      padding-bottom: calc(72px / var(--ui-scale));
     }
     .section-hero + .section,
     .section-hero + .section-sm {
-      padding-top: 36px;
+      padding-top: calc(36px / var(--ui-scale));
     }
     .section-head {
-      margin-bottom: 48px;
+      margin-bottom: calc(48px / var(--ui-scale));
     }
   }
 }
@@ -369,6 +369,36 @@ body {
 /* Flat page tops on the light theme */
 :root[data-theme="light"] [class*="blur-[1"] {
   display: none;
+}
+
+/* Title on the left, intro text on the right, so wide screens have no empty half */
+@media (min-width: 1024px) {
+  .page-head {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    column-gap: 64px;
+    justify-items: start;
+  }
+  .page-head > * {
+    grid-column: 1;
+  }
+  .page-head > p {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    align-self: end;
+    margin: 0;
+  }
+  /* With two paragraphs, only the last one moves to the right */
+  .page-head > p:not(:last-child) {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 20px;
+  }
+  .page-head > h1,
+  .page-head > h2 {
+    margin-bottom: 0;
+    text-wrap: balance;
+  }
 }
 
 /* ===== HOMEPAGE BOXES ===== */

@@ -160,7 +160,7 @@ export default function BlogPage() {
             }}
           />
         </div>
-        <div className="page-wrap relative z-10">
+        <div className="page-wrap relative z-10 page-head">
           <h1
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}

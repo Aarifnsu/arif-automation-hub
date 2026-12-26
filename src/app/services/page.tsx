@@ -30,7 +30,7 @@ export default function ServicesPage() {
           />
         </div>
 
-        <div className="relative z-10 page-wrap">
+        <div className="relative z-10 page-wrap page-head">
           <span
             className="inline-block text-[15px] font-semibold mb-4"
             style={{ color: "var(--neon-cyan)" }}

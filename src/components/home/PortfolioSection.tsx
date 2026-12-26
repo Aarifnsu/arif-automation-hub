@@ -26,9 +26,9 @@ export default function PortfolioSection() {
   return (
     <section className="section px-4" style={{ background: "var(--page)" }}>
       <div className="page-wrap">
-        <div className="max-w-[640px] mb-8 md:mb-10">
+        <div className="page-head mb-8 md:mb-10">
           <h2 className="home-h2">Projects That Speak for Themselves</h2>
-          <p className="home-lead mt-4">
+          <p className="home-lead mt-4 lg:mt-0">
             Real results for real businesses. Explore our latest work across
             industries.
           </p>

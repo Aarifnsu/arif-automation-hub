@@ -33,9 +33,9 @@ export default function TestimonialsSection() {
         transition: "background 0.4s",
       }}
     >
-      <div className="page-wrap mb-8 md:mb-10">
+      <div className="page-wrap page-head mb-8 md:mb-10">
         <h2 className="home-h2">What Our Clients Say</h2>
-        <p className="home-lead mt-4 max-w-[640px]">
+        <p className="home-lead mt-4 lg:mt-0">
           Don&apos;t just take our word for it — hear from the businesses
           we&apos;ve helped grow.
         </p>
