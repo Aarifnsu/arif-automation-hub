@@ -62,10 +62,10 @@ export default function Navbar() {
           borderBottom: "1px solid var(--card-border)",
         }}
       >
-        <div className="max-w-[1160px] mx-auto flex items-center justify-between h-[72px] xl:h-[80px] px-4 min-[1192px]:px-0 gap-3 relative">
+        <div className="page-gutter flex items-center justify-between h-[72px] xl:h-[80px] gap-3 relative">
           {/* Mobile burger */}
           <button
-            className="hidden max-md:flex flex-col gap-[5px] bg-transparent border-none cursor-pointer absolute left-4 z-10"
+            className="hidden max-md:flex flex-col gap-[5px] bg-transparent border-none cursor-pointer absolute left-[var(--gutter)] z-10"
             onClick={() => setSidebarOpen(!sidebarOpen)}
             aria-label="Toggle menu"
           >
@@ -309,7 +309,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile theme toggle */}
-          <div className="hidden max-md:flex absolute right-4">
+          <div className="hidden max-md:flex absolute right-[var(--gutter)]">
             <ThemeToggle />
           </div>
         </div>

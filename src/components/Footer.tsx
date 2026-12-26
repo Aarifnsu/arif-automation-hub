@@ -84,7 +84,7 @@ function FooterColumn({
         aria-controls={`footer-${id}`}
       >
         <h4
-          className="font-semibold text-sm uppercase tracking-wider"
+          className="font-display font-semibold text-base"
           style={{ color: "var(--text-primary)" }}
         >
           {title}
@@ -120,7 +120,7 @@ export default function Footer() {
         borderTop: "1px solid var(--card-border)",
       }}
     >
-      <div className="max-w-[1192px] mx-auto px-4 section">
+      <div className="page-gutter section">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-10">
           {/* Brand — always visible */}
           <div className="mb-2 md:mb-0">
@@ -162,7 +162,7 @@ export default function Footer() {
             {/* Marketplace badges */}
             <div className="mt-5">
               <div
-                className="text-[11px] uppercase tracking-wider font-semibold mb-2"
+                className="text-sm font-semibold mb-2"
                 style={{ color: "var(--text-muted)" }}
               >
                 Also hire us on

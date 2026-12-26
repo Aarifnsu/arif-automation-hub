@@ -6,7 +6,7 @@ export default function AnnouncementBar() {
       className="relative z-[100] px-4 py-2.5 text-white text-[13px] sm:text-sm"
       style={{ background: "var(--navy-deep)" }}
     >
-      <div className="max-w-[1280px] mx-auto flex items-center justify-center gap-x-5 text-center">
+      <div className="page-wrap flex items-center justify-center gap-x-5 text-center">
         <span>
           <strong className="font-display font-bold">3AH</strong> is short for{" "}
           <strong className="font-semibold">Arif AI Automation Hub</strong>

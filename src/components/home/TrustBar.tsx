@@ -15,7 +15,7 @@ export default function TrustBar() {
         transition: "background 0.4s, border-color 0.4s",
       }}
     >
-      <div className="max-w-[1160px] mx-auto grid grid-cols-4 gap-2 md:gap-8 text-center">
+      <div className="page-wrap grid grid-cols-4 gap-2 md:gap-8 text-center">
         {stats.map((stat) => (
           <div key={stat.label}>
             <div

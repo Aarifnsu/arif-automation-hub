@@ -38,7 +38,7 @@ export default async function CaseStudyPage({
       {/* Hero */}
       <section
         className="relative overflow-hidden section-hero px-4"
-        style={{ background: project.gradient, transition: "background 0.4s" }}
+        style={{ background: "var(--navy)", transition: "background 0.4s" }}
       >
         <div className="absolute inset-0 pointer-events-none opacity-30">
           <div
@@ -47,9 +47,9 @@ export default async function CaseStudyPage({
           />
         </div>
 
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <span
-            className="inline-block text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full mb-6"
+            className="inline-block text-[13px] font-semibold px-4 py-1.5 rounded-full mb-6"
             style={{
               background: "rgba(255, 255, 255, 0.15)",
               color: "#fff",
@@ -63,7 +63,7 @@ export default async function CaseStudyPage({
             {project.title}
           </h1>
 
-          <p className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto text-white/80">
+          <p className="text-lg md:text-xl leading-relaxed max-w-2xl text-white/80">
             {project.shortDesc}
           </p>
         </div>
@@ -77,9 +77,9 @@ export default async function CaseStudyPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[800px] mx-auto">
+        <div className="page-wrap">
           <span
-            className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+            className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}
           >
             The Challenge
@@ -91,7 +91,7 @@ export default async function CaseStudyPage({
             What They Needed
           </h2>
           <p
-            className="text-lg leading-relaxed"
+            className="text-lg leading-relaxed max-w-3xl"
             style={{ color: "var(--text-secondary)" }}
           >
             {project.challenge}
@@ -107,9 +107,9 @@ export default async function CaseStudyPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[800px] mx-auto">
+        <div className="page-wrap">
           <span
-            className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+            className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}
           >
             Our Solution
@@ -121,7 +121,7 @@ export default async function CaseStudyPage({
             How We Delivered
           </h2>
           <p
-            className="text-lg leading-relaxed"
+            className="text-lg leading-relaxed max-w-3xl"
             style={{ color: "var(--text-secondary)" }}
           >
             {project.solution}
@@ -137,10 +137,10 @@ export default async function CaseStudyPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
-          <div className="text-center section-head">
+        <div className="page-wrap">
+          <div className="max-w-[680px] section-head">
             <span
-              className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+              className="inline-block text-[15px] font-semibold mb-3"
               style={{ color: "var(--neon-cyan)" }}
             >
               Results
@@ -153,11 +153,11 @@ export default async function CaseStudyPage({
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[960px] mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {project.results.map((result, i) => (
               <div
                 key={i}
-                className="rounded-2xl p-6 text-center transition-all duration-400"
+                className="rounded-xl p-6 text-center transition-all duration-400"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",
@@ -184,9 +184,9 @@ export default async function CaseStudyPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[800px] mx-auto text-center">
+        <div className="page-wrap">
           <span
-            className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+            className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}
           >
             Tech Stack
@@ -198,7 +198,7 @@ export default async function CaseStudyPage({
             Technologies Used
           </h2>
 
-          <div className="flex flex-wrap justify-center gap-3">
+          <div className="flex flex-wrap gap-3">
             {project.technologies.map((tech) => (
               <span
                 key={tech}
@@ -227,7 +227,7 @@ export default async function CaseStudyPage({
         >
           <div className="max-w-[800px] mx-auto text-center">
             <div
-              className="rounded-2xl p-10 md:p-14"
+              className="rounded-xl p-10 md:p-14"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",

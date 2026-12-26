@@ -20,7 +20,7 @@ export default function JobFilter({ jobs, departments }: JobFilterProps) {
   return (
     <div>
       {/* Department filter buttons */}
-      <div className="flex flex-wrap gap-3 mb-10 justify-center">
+      <div className="flex flex-wrap gap-3 mb-10">
         {departments.map((dept) => (
           <button
             key={dept}

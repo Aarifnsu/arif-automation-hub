@@ -1,20 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import Art, { artFor } from "@/components/Art";
 import Link from "next/link";
 import type { PortfolioProject } from "@/data/portfolio";
 import MobileCarousel from "@/components/MobileCarousel";
-
-const portfolioImages: Record<string, string> = {
-  "🛍️": "/images/shopify-complete-store-solution.webp",
-  "🤖": "/images/ai-bot-task-automation-assistant.webp",
-  "🌐": "/images/custom-code-development-database.webp",
-  "⚙️": "/images/ecommerce-store-automation-workflow.webp",
-  "🚗": "/images/ecommerce-store-automation-workflow.webp",
-  "👗": "/images/ecommerce-mobile-responsive-sales-growth.webp",
-  "🎨": "/images/ui-ux-design-creative-tools.webp",
-};
 
 interface PortfolioFilterProps {
   projects: PortfolioProject[];
@@ -35,7 +25,7 @@ export default function PortfolioFilter({
   return (
     <>
       {/* Filter tabs */}
-      <div className="flex flex-wrap justify-center gap-3 mb-14">
+      <div className="flex flex-wrap gap-3 mb-9">
         {categories.map((cat) => (
           <button
             key={cat.value}
@@ -68,31 +58,22 @@ export default function PortfolioFilter({
         {filtered.map((project) => (
           <div
             key={project.slug}
-            className="rounded-2xl overflow-hidden transition-all duration-400 hover:-translate-y-1 h-full w-full"
+            className="rounded-xl overflow-hidden transition-all duration-400 hover:-translate-y-1 h-full w-full"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",
             }}
           >
-            {/* Gradient area with icon */}
-            <div
-              className="h-40 md:h-48 flex items-center justify-center relative"
-              style={{ background: project.gradient }}
-            >
-              <Image
-                src={portfolioImages[project.icon] || "/images/shopify-complete-store-solution.webp"}
-                alt={project.title}
-                width={200}
-                height={192}
-                className="object-cover w-full h-full"
-              />
+            {/* Illustration */}
+            <div className="h-48 md:h-60">
+              <Art kind={artFor(project.icon)} />
             </div>
 
             {/* Card content */}
             <div className="p-6">
               {/* Tag badge */}
               <span
-                className="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-3"
+                className="inline-block text-[13px] font-semibold px-3 py-1 rounded-full mb-3"
                 style={{
                   background: "rgba(37, 99, 235, 0.1)",
                   color: "var(--electric-blue)",

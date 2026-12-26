@@ -33,7 +33,7 @@ export default function TestimonialsSection() {
         transition: "background 0.4s",
       }}
     >
-      <div className="max-w-[1160px] mx-auto mb-8 md:mb-10">
+      <div className="page-wrap mb-8 md:mb-10">
         <h2 className="home-h2">What Our Clients Say</h2>
         <p className="home-lead mt-4 max-w-[640px]">
           Don&apos;t just take our word for it — hear from the businesses
@@ -42,7 +42,7 @@ export default function TestimonialsSection() {
       </div>
 
       {/* Testimonials — auto-sliding carousel on mobile, grid on desktop */}
-      <div className="max-w-[1160px] mx-auto">
+      <div className="page-wrap">
       <MobileCarousel desktopClassName="grid-cols-2 lg:grid-cols-3 gap-4" autoScrollMs={3000}>
         {testimonials.map((t) => (
           <div

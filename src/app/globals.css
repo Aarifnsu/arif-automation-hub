@@ -42,6 +42,11 @@
   --accent: #22d3ee;
   --accent-text: #4fd0f3;
   --danger: #fda29b;
+  --art-bg: #13294c;
+  --art-ink: #dce8f7;
+  --art-panel: #0b1a33;
+  --art-soft: #1c3a68;
+  --art-mid: #58779f;
   --peak-1: #24477d;
   --peak-2: #22b8e6;
   --peak-3: #1f6fe0;
@@ -90,6 +95,11 @@
   --accent: #16a5d4;
   --accent-text: #0a7396;
   --danger: #b42318;
+  --art-bg: #dff4fb;
+  --art-ink: #0a2342;
+  --art-panel: #ffffff;
+  --art-soft: #e6eff8;
+  --art-mid: #a9b8ca;
   --peak-1: #0a2342;
   --peak-2: #22b8e6;
   --peak-3: #1f6fe0;
@@ -128,6 +138,48 @@ body {
   overflow-x: hidden;
   line-height: 1.6;
   transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* ===== FLUID PAGE WIDTH =====
+   Content fills the screen, leaving the same gap on both sides: 16px on phones,
+   growing to 58px on large displays. Above 1600px the whole page scales up with
+   the screen, so text and boxes grow instead of leaving empty space. */
+:root {
+  --ui-scale: 1;
+  --gutter: calc(clamp(16px, 3.6vw, 58px) / var(--ui-scale));
+}
+body {
+  zoom: var(--ui-scale);
+}
+@media (min-width: 1664px) { :root { --ui-scale: 1.083; } }
+@media (min-width: 1792px) { :root { --ui-scale: 1.167; } }
+@media (min-width: 1920px) { :root { --ui-scale: 1.25; } }
+@media (min-width: 2048px) { :root { --ui-scale: 1.333; } }
+@media (min-width: 2176px) { :root { --ui-scale: 1.417; } }
+@media (min-width: 2304px) { :root { --ui-scale: 1.5; } }
+@media (min-width: 2432px) { :root { --ui-scale: 1.583; } }
+@media (min-width: 2560px) { :root { --ui-scale: 1.667; } }
+@media (min-width: 2688px) { :root { --ui-scale: 1.75; } }
+@media (min-width: 2816px) { :root { --ui-scale: 1.833; } }
+@media (min-width: 2944px) { :root { --ui-scale: 1.917; } }
+@media (min-width: 3072px) { :root { --ui-scale: 2.0; } }
+@media (min-width: 3200px) { :root { --ui-scale: 2.083; } }
+@media (min-width: 3328px) { :root { --ui-scale: 2.167; } }
+@media (min-width: 3456px) { :root { --ui-scale: 2.25; } }
+@media (min-width: 3584px) { :root { --ui-scale: 2.333; } }
+@media (min-width: 3712px) { :root { --ui-scale: 2.417; } }
+@media (min-width: 3840px) { :root { --ui-scale: 2.5; } }
+
+/* Inside a section that already has px-4 */
+.page-wrap {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: calc(var(--gutter) - 16px);
+}
+/* For bars and footers without their own side padding */
+.page-gutter {
+  width: 100%;
+  padding-inline: var(--gutter);
 }
 
 /* ===== ANIMATIONS ===== */
@@ -309,22 +361,14 @@ body {
   border-color: var(--electric-blue);
   background: var(--hero-glow1);
 }
-.brand-panel {
-  background: linear-gradient(150deg, rgba(37, 99, 235, 0.2), rgba(6, 182, 212, 0.05) 60%),
-    var(--menu-bg);
-  border: 1px solid var(--card-border);
-  box-shadow: 0 30px 70px var(--shadow-color);
-}
-.hero-backdrop {
-  background: radial-gradient(52% 70% at 82% 30%, rgba(37, 99, 235, 0.24), transparent 70%),
-    radial-gradient(40% 50% at 5% 100%, rgba(6, 182, 212, 0.12), transparent 70%);
-}
-.brand-row {
-  animation: fade-in-up 0.5s ease both;
-}
 .marquee-mask {
   -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
   mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+
+/* Flat page tops on the light theme */
+:root[data-theme="light"] [class*="blur-[1"] {
+  display: none;
 }
 
 /* ===== HOMEPAGE BOXES ===== */

@@ -28,7 +28,7 @@ const features = [
 export default function WhyUsSection() {
   return (
     <section className="section px-4" style={{ background: "var(--tint)" }}>
-      <div className="max-w-[1160px] mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 lg:gap-16">
+      <div className="page-wrap grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 lg:gap-16">
         <div>
           <div className="lg:sticky lg:top-28">
             <h2 className="home-h2">Why 3AH: Built Different. Deliver Better.</h2>

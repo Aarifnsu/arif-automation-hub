@@ -47,7 +47,7 @@ export default async function JobDetailPage({
             }}
           />
         </div>
-        <div className="max-w-[1280px] mx-auto relative z-10">
+        <div className="page-wrap relative z-10">
           <Link
             href="/careers"
             className="inline-flex items-center gap-2 text-sm font-semibold no-underline mb-8 transition-colors duration-300"
@@ -92,12 +92,12 @@ export default async function JobDetailPage({
 
       {/* Content */}
       <section className="section-sm px-4" style={{ background: "var(--bg-secondary)" }}>
-        <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div className="page-wrap grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Main content */}
           <div className="lg:col-span-2 space-y-10">
             {/* About the Role */}
             <div
-              className="rounded-2xl p-6 md:p-8"
+              className="rounded-xl p-6 md:p-8"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -116,7 +116,7 @@ export default async function JobDetailPage({
 
             {/* Responsibilities */}
             <div
-              className="rounded-2xl p-6 md:p-8"
+              className="rounded-xl p-6 md:p-8"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -140,7 +140,7 @@ export default async function JobDetailPage({
 
             {/* Requirements */}
             <div
-              className="rounded-2xl p-6 md:p-8"
+              className="rounded-xl p-6 md:p-8"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -164,7 +164,7 @@ export default async function JobDetailPage({
 
             {/* Nice to Have */}
             <div
-              className="rounded-2xl p-6 md:p-8"
+              className="rounded-xl p-6 md:p-8"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -220,7 +220,7 @@ export default async function JobDetailPage({
 
             {/* Apply CTA */}
             <div
-              className="rounded-2xl p-8 text-center"
+              className="rounded-xl p-8 text-center"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -253,7 +253,7 @@ export default async function JobDetailPage({
           {/* Sidebar */}
           <div className="lg:col-span-1">
             <div
-              className="rounded-2xl p-6 sticky top-[96px] xl:top-[112px]"
+              className="rounded-xl p-6 sticky top-[96px] xl:top-[112px]"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -285,7 +285,7 @@ export default async function JobDetailPage({
                     style={{ borderBottom: "1px solid var(--card-border)" }}
                   >
                     <div
-                      className="text-xs uppercase tracking-wider mb-1"
+                      className="text-sm mb-1"
                       style={{ color: "var(--text-muted)" }}
                     >
                       {item.label}

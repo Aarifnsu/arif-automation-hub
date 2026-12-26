@@ -1,19 +1,10 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Art, { artFor } from "@/components/Art";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { serviceDetails } from "@/data/serviceDetails";
 import FAQAccordion from "@/components/FAQAccordion";
 import PaymentPolicy from "@/components/PaymentPolicy";
-
-const serviceImages: Record<string, string> = {
-  "🛍️": "/images/shopify-complete-store-solution.webp",
-  "🤖": "/images/ai-bot-task-automation-assistant.webp",
-  "💻": "/images/custom-code-development-database.webp",
-  "🎨": "/images/ui-ux-design-creative-tools.webp",
-  "📊": "/images/seo-analytics-performance-dashboard.webp",
-  "📱": "/images/shopify-mobile-app-integration.webp",
-};
 
 const slugs = Object.keys(serviceDetails);
 
@@ -55,18 +46,7 @@ export default async function ServiceDetailPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="absolute inset-0 pointer-events-none">
-          <div
-            className="absolute w-[500px] h-[500px] rounded-full blur-[120px] opacity-30"
-            style={{
-              top: "-150px",
-              right: "-100px",
-              background: service.gradient,
-            }}
-          />
-        </div>
-
-        <div className="relative z-10 max-w-[1280px] mx-auto">
+        <div className="relative z-10 page-wrap">
           <Link
             href="/services"
             className="inline-flex items-center gap-2 text-sm font-medium no-underline mb-8 transition-colors duration-200"
@@ -75,22 +55,7 @@ export default async function ServiceDetailPage({
             &larr; All Services
           </Link>
 
-          <div className="flex items-start gap-6 flex-wrap">
-            <div
-              className="w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0 overflow-hidden relative"
-              style={{
-                background: service.gradient,
-              }}
-            >
-              <Image
-                src={serviceImages[service.icon] || "/images/shopify-complete-store-solution.webp"}
-                alt={service.title}
-                width={64}
-                height={64}
-                className="object-cover w-full h-full"
-              />
-            </div>
-
+          <div className="flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-14">
             <div className="flex-1 min-w-0">
               <h1
                 className="font-display text-4xl md:text-5xl font-extrabold leading-[1.1] mb-3"
@@ -111,6 +76,10 @@ export default async function ServiceDetailPage({
                 {service.description}
               </p>
             </div>
+
+            <div className="w-full lg:w-[42%] aspect-[4/3] max-h-[340px] rounded-xl overflow-hidden">
+              <Art kind={artFor(service.icon)} />
+            </div>
           </div>
         </div>
       </section>
@@ -123,10 +92,10 @@ export default async function ServiceDetailPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
-          <div className="text-center section-head">
+        <div className="page-wrap">
+          <div className="max-w-[680px] section-head">
             <span
-              className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+              className="inline-block text-[15px] font-semibold mb-3"
               style={{ color: "var(--neon-cyan)" }}
             >
               What We Offer
@@ -143,7 +112,7 @@ export default async function ServiceDetailPage({
             {service.features.map((feat) => (
               <div
                 key={feat.title}
-                className="rounded-2xl p-7 transition-all duration-300 hover:-translate-y-1"
+                className="rounded-xl p-7 transition-all duration-300 hover:-translate-y-1"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",
@@ -179,10 +148,10 @@ export default async function ServiceDetailPage({
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
-          <div className="text-center max-w-[800px] mx-auto section-head">
+        <div className="page-wrap">
+          <div className="max-w-[680px] section-head">
             <span
-              className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+              className="inline-block text-[15px] font-semibold mb-3"
               style={{ color: "var(--neon-cyan)" }}
             >
               Our Process
@@ -202,7 +171,7 @@ export default async function ServiceDetailPage({
             </p>
           </div>
 
-          <div className="relative max-w-[1280px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="relative page-wrap grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Connecting line */}
             <div
               className="hidden lg:block absolute h-[2px] opacity-30"
@@ -258,9 +227,9 @@ export default async function ServiceDetailPage({
         }}
       >
         <div className="max-w-[720px] mx-auto">
-          <div className="text-center section-head">
+          <div className="max-w-[680px] section-head">
             <span
-              className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+              className="inline-block text-[15px] font-semibold mb-3"
               style={{ color: "var(--neon-cyan)" }}
             >
               FAQ
@@ -287,7 +256,7 @@ export default async function ServiceDetailPage({
         }}
       >
         <div
-          className="max-w-[800px] mx-auto text-center rounded-2xl p-12 md:p-16"
+          className="max-w-[800px] mx-auto text-center rounded-xl p-12 md:p-16"
           style={{
             background: "var(--bg-card)",
             border: "1px solid var(--card-border)",

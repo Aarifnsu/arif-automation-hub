@@ -20,7 +20,7 @@ const steps = [
 export default function ProcessSection() {
   return (
     <section className="section px-4" style={{ background: "var(--tint)" }}>
-      <div className="max-w-[1160px] mx-auto grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 lg:gap-16">
+      <div className="page-wrap grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 lg:gap-16">
         <div>
           <h2 className="home-h2">From Idea to Launch in 4 Steps</h2>
           <p className="home-lead mt-4">A proven process that delivers results every time.</p>

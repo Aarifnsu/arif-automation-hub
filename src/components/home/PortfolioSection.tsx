@@ -1,24 +1,21 @@
 import Link from "next/link";
-import Image from "next/image";
+import Art from "@/components/Art";
 
 const projects = [
   {
-    image: "/images/online-store-product-showcase.webp",
-    position: "50% 50%",
+    art: "store" as const,
     tag: "Shopify",
     title: "Beauty with Thai",
     desc: "Complete Shopify store build with custom theme, product setup, and SEO optimization.",
   },
   {
-    image: "/images/ecommerce-store-automation-workflow.webp",
-    position: "78% 50%",
+    art: "flow" as const,
     tag: "AI Automation",
     title: "Smart Order Processing",
     desc: "AI-powered workflow automation reducing order processing time by 70%.",
   },
   {
-    image: "/images/responsive-web-design-layout.webp",
-    position: "100% 50%",
+    art: "site" as const,
     tag: "WordPress",
     title: "Chemora Buildtech",
     desc: "Corporate website with modern design, fast loading, and full SEO implementation.",
@@ -28,7 +25,7 @@ const projects = [
 export default function PortfolioSection() {
   return (
     <section className="section px-4" style={{ background: "var(--page)" }}>
-      <div className="max-w-[1160px] mx-auto">
+      <div className="page-wrap">
         <div className="max-w-[640px] mb-8 md:mb-10">
           <h2 className="home-h2">Projects That Speak for Themselves</h2>
           <p className="home-lead mt-4">
@@ -39,15 +36,8 @@ export default function PortfolioSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {projects.map((p) => (
             <Link key={p.title} href="/portfolio" className="group box box-link overflow-hidden no-underline">
-              <div className="relative aspect-[4/3] overflow-hidden bg-[#071a33]">
-                <Image
-                  src={p.image}
-                  alt=""
-                  fill
-                  sizes="(max-width: 768px) 100vw, 380px"
-                  style={{ objectPosition: p.position }}
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
+              <div className="aspect-[4/3] overflow-hidden">
+                <Art kind={p.art} className="transition-transform duration-500 group-hover:scale-[1.04]" />
               </div>
               <div className="p-6">
                 <span className="text-[15px] font-semibold" style={{ color: "var(--accent-text)" }}>{p.tag}</span>

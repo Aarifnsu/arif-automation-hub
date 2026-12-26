@@ -27,7 +27,7 @@ export default function ContactPage() {
             }}
           />
         </div>
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <h1
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}
@@ -35,7 +35,7 @@ export default function ContactPage() {
             Talk to <span className="gradient-text">3AH</span>
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             Have a project in mind? Let&apos;s talk about how we can help your
@@ -46,11 +46,11 @@ export default function ContactPage() {
 
       {/* Contact Section */}
       <section className="section px-4" style={{ background: "var(--bg-secondary)" }}>
-        <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+        <div className="page-wrap grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Contact Form */}
           <div className="md:col-span-1 lg:col-span-3">
             <div
-              className="rounded-2xl p-6 md:p-8"
+              className="rounded-xl p-6 md:p-8"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -66,7 +66,7 @@ export default function ContactPage() {
           <div className="md:col-span-1 lg:col-span-2 space-y-6">
             {/* Email */}
             <div
-              className="rounded-2xl p-5 flex items-start gap-4"
+              className="rounded-xl p-5 flex items-start gap-4"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -79,7 +79,7 @@ export default function ContactPage() {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
               </div>
               <div>
-                <div className="text-xs uppercase tracking-wider mb-1" style={{ color: "var(--text-muted)" }}>Email Us</div>
+                <div className="text-sm mb-1" style={{ color: "var(--text-muted)" }}>Email Us</div>
                 <a href="mailto:arif.frelance@gmail.com" className="text-sm font-semibold no-underline" style={{ color: "var(--text-primary)" }}>
                   arif.frelance@gmail.com
                 </a>
@@ -88,7 +88,7 @@ export default function ContactPage() {
 
             {/* Location */}
             <div
-              className="rounded-2xl p-5 flex items-start gap-4"
+              className="rounded-xl p-5 flex items-start gap-4"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -101,14 +101,14 @@ export default function ContactPage() {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
               <div>
-                <div className="text-xs uppercase tracking-wider mb-1" style={{ color: "var(--text-muted)" }}>Location</div>
+                <div className="text-sm mb-1" style={{ color: "var(--text-muted)" }}>Location</div>
                 <div className="text-sm font-semibold" style={{ color: "var(--text-primary)" }}>Remote - Worldwide</div>
               </div>
             </div>
 
             {/* Response Time */}
             <div
-              className="rounded-2xl p-5 flex items-start gap-4"
+              className="rounded-xl p-5 flex items-start gap-4"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -121,14 +121,14 @@ export default function ContactPage() {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               </div>
               <div>
-                <div className="text-xs uppercase tracking-wider mb-1" style={{ color: "var(--text-muted)" }}>Response Time</div>
+                <div className="text-sm mb-1" style={{ color: "var(--text-muted)" }}>Response Time</div>
                 <div className="text-sm font-semibold" style={{ color: "var(--text-primary)" }}>Within 24 hours</div>
               </div>
             </div>
 
             {/* Office Hours */}
             <div
-              className="rounded-2xl p-5"
+              className="rounded-xl p-5"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -153,7 +153,7 @@ export default function ContactPage() {
 
             {/* Social Links */}
             <div
-              className="rounded-2xl p-5"
+              className="rounded-xl p-5"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
@@ -186,7 +186,7 @@ export default function ContactPage() {
             </div>
 
             {/* Decorative element */}
-            <div className="rounded-2xl p-6 text-center" style={{ background: "var(--gradient-blue)" }}>
+            <div className="rounded-xl p-6 text-center" style={{ background: "var(--gradient-blue)" }}>
               <div className="w-12 h-12 mx-auto mb-3 rounded-xl flex items-center justify-center" style={{ background: "rgba(255, 255, 255, 0.15)" }}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
               </div>

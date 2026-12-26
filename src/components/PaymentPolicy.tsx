@@ -75,7 +75,7 @@ export default function PaymentPolicy({
         transition: "background 0.4s",
       }}
     >
-      <div className="max-w-[1100px] mx-auto">
+      <div className="page-wrap">
         <div
           className="rounded-[20px] p-6 md:p-10"
           style={{

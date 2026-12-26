@@ -35,7 +35,7 @@ export default function HomeContact() {
 
   return (
     <section className="section px-4" style={{ background: "var(--page)" }}>
-      <div className="max-w-[1160px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
+      <div className="page-wrap grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
         <div>
           <h2 className="home-h2">Tell 3AH about your project</h2>
           <p className="home-lead mt-4 max-w-[30rem]">

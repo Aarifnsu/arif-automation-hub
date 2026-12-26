@@ -126,7 +126,7 @@ export default function TrustedBySection() {
         transition: "background 0.4s, border-color 0.4s",
       }}
     >
-      <div className="max-w-[1160px] mx-auto">
+      <div className="page-wrap">
         {/* Heading */}
         <p
           className="text-center text-[15px] font-semibold mb-6"

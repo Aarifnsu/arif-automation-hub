@@ -160,7 +160,7 @@ export default function BlogPage() {
             }}
           />
         </div>
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <h1
             className="font-display text-4xl md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] mb-6"
             style={{ color: "var(--text-primary)" }}
@@ -168,7 +168,7 @@ export default function BlogPage() {
             The 3AH <span className="gradient-text">Blog</span>
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             Insights, guides, and updates on AI automation, Shopify development,
@@ -179,12 +179,12 @@ export default function BlogPage() {
 
       {/* Blog Posts */}
       <section className="section px-4" style={{ background: "var(--bg-secondary)" }}>
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
             {blogPosts.map((post) => (
               <div
                 key={post.slug}
-                className="rounded-2xl overflow-hidden transition-all duration-300 hover:-translate-y-1"
+                className="rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",
@@ -246,14 +246,14 @@ export default function BlogPage() {
       <section className="section px-4" style={{ background: "var(--bg-secondary)" }}>
         <div className="max-w-[800px] mx-auto text-center">
           <div
-            className="rounded-2xl p-10 md:p-14"
+            className="rounded-xl p-10 md:p-14"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",
             }}
           >
             <div
-              className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6"
+              className="w-20 h-20 rounded-xl flex items-center justify-center mx-auto mb-6"
               style={{ background: "rgba(37, 99, 235, 0.1)" }}
             >
               <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--electric-blue)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>

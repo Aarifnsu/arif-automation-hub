@@ -69,7 +69,7 @@ export default function CareersPage() {
             }}
           />
         </div>
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <div
             className="inline-flex items-center gap-2 rounded-full text-sm font-semibold mb-6"
             style={{
@@ -88,14 +88,14 @@ export default function CareersPage() {
             Join <span className="gradient-text">3AH</span>
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             Build the future of AI-powered business solutions with a global,
             remote-first team that values innovation, growth, and real impact.
           </p>
           <p
-            className="text-base md:text-lg leading-relaxed max-w-2xl mx-auto mt-6 rounded-xl px-6 py-4"
+            className="text-base md:text-lg leading-relaxed max-w-2xl mt-6 rounded-xl px-6 py-4"
             style={{
               color: "var(--text-secondary)",
               background: "var(--bg-card)",
@@ -119,15 +119,15 @@ export default function CareersPage() {
         className="section px-4"
         style={{ background: "var(--bg-secondary)" }}
       >
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
           <h2
-            className="font-display text-3xl md:text-4xl font-bold text-center mb-4"
+            className="font-display text-3xl md:text-4xl font-bold mb-4"
             style={{ color: "var(--text-primary)" }}
           >
             Why Work <span className="gradient-text">With Us</span>
           </h2>
           <p
-            className="text-center text-lg section-head max-w-2xl mx-auto"
+            className="text-lg section-head max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             We offer more than just a job. Join a team where your work matters
@@ -137,7 +137,7 @@ export default function CareersPage() {
             {benefits.map((b) => (
               <div
                 key={b.title}
-                className="rounded-2xl p-6 text-center transition-all duration-300 hover:-translate-y-1"
+                className="rounded-xl p-6 text-center transition-all duration-300 hover:-translate-y-1"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",
@@ -163,15 +163,15 @@ export default function CareersPage() {
 
       {/* Open Positions */}
       <section className="section px-4" style={{ background: "var(--bg-primary)" }}>
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
           <h2
-            className="font-display text-3xl md:text-4xl font-bold text-center mb-4"
+            className="font-display text-3xl md:text-4xl font-bold mb-4"
             style={{ color: "var(--text-primary)" }}
           >
             Open <span className="gradient-text">Positions</span>
           </h2>
           <p
-            className="text-center text-lg section-head max-w-2xl mx-auto"
+            className="text-lg section-head max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             All roles below are currently <strong>closed</strong> — they&apos;re
@@ -188,7 +188,7 @@ export default function CareersPage() {
         style={{ background: "var(--bg-secondary)" }}
       >
         <div
-          className="max-w-[800px] mx-auto text-center rounded-2xl p-10 md:p-14"
+          className="max-w-[800px] mx-auto text-center rounded-xl p-10 md:p-14"
           style={{
             background: "var(--bg-card)",
             border: "1px solid var(--card-border)",

@@ -5,7 +5,7 @@ import StorePhone from "./StorePhone";
 export default function HeroSection() {
   return (
     <section className="px-4 overflow-hidden" style={{ background: "var(--page)" }}>
-      <div className="max-w-[1160px] mx-auto grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-12 items-center pt-12 pb-14 md:pt-16 lg:pt-14 lg:pb-20">
+      <div className="page-wrap grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-12 items-center pt-12 pb-14 md:pt-16 lg:pt-14 lg:pb-20">
         <div>
           <h1
             className="font-display text-[42px] md:text-6xl xl:text-[68px] font-bold leading-[1.06] tracking-[-0.03em] text-balance"
@@ -29,7 +29,7 @@ export default function HeroSection() {
             </Link>
           </div>
         </div>
-        <div className="relative mx-auto w-full max-w-[560px] flex justify-center pt-[13%]">
+        <div className="relative mx-auto lg:mr-0 w-full max-w-[600px] flex justify-center pt-[13%]">
           <HeroPeaks className="absolute inset-x-0 bottom-0 w-full h-auto" />
           <div className="relative max-sm:[zoom:0.8]">
             <StorePhone />

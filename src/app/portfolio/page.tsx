@@ -31,9 +31,9 @@ export default function PortfolioPage() {
           />
         </div>
 
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <span
-            className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+            className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}
           >
             Our Work
@@ -45,7 +45,7 @@ export default function PortfolioPage() {
             3AH <span className="gradient-text">Portfolio</span>
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             Real projects. Real results. Explore how we have helped businesses
@@ -63,7 +63,7 @@ export default function PortfolioPage() {
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
           <PortfolioFilter
             projects={portfolioProjects}
             categories={portfolioCategories}

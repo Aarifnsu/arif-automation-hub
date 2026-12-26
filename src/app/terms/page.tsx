@@ -116,7 +116,7 @@ export default function TermsPage() {
         className="relative overflow-hidden section px-4"
         style={{ background: "var(--bg-primary)" }}
       >
-        <div className="max-w-[1280px] mx-auto relative z-10">
+        <div className="page-wrap relative z-10">
           <h1
             className="font-display text-3xl md:text-4xl lg:text-5xl font-extrabold leading-[1.1] mb-4"
             style={{ color: "var(--text-primary)" }}
@@ -133,7 +133,7 @@ export default function TermsPage() {
       <section className="section-sm px-4" style={{ background: "var(--bg-secondary)" }}>
         <div className="max-w-[800px] mx-auto">
           <div
-            className="rounded-2xl p-6 md:p-10"
+            className="rounded-xl p-6 md:p-10"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",

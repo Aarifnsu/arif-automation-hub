@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { teamMembers } from "@/data/team";
 import { marketplaces } from "@/data/marketplaces";
-import BrandMeaning from "@/components/BrandMeaning";
+import { MeaningBoxes } from "@/components/home/MeaningSection";
 import TeamCarousel from "@/components/about/TeamCarousel";
 
 export const metadata: Metadata = {
@@ -104,9 +104,9 @@ export default function AboutPage() {
           />
         </div>
 
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <span
-            className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+            className="inline-block text-[15px] font-semibold mb-3"
             style={{ color: "var(--neon-cyan)" }}
           >
             Who We Are
@@ -117,7 +117,7 @@ export default function AboutPage() {
             Meet 3AH
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             3AH is a global digital services team specializing in AI automation,
@@ -130,21 +130,16 @@ export default function AboutPage() {
 
       {/* What the name means */}
       <section className="section px-4" style={{ background: "var(--bg-primary)" }}>
-        <div className="max-w-[1120px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14 items-center">
-          <div>
-            <h2
-              className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.15] mb-4"
-              style={{ color: "var(--text-primary)" }}
-            >
-              Three A&apos;s and a Hub
-            </h2>
-            <p className="text-base md:text-lg leading-relaxed" style={{ color: "var(--text-secondary)" }}>
+        <div className="page-wrap">
+          <div className="max-w-[680px] mb-8 md:mb-10">
+            <h2 className="home-h2">Three A&apos;s and a Hub</h2>
+            <p className="home-lead mt-4">
               Our full name is Arif AI Automation Hub. Clients needed something
               quicker to say, so we shortened it: three words that start with A,
               then Hub. Same team, same website, easier to remember.
             </p>
           </div>
-          <BrandMeaning />
+          <MeaningBoxes />
         </div>
       </section>
 
@@ -156,10 +151,10 @@ export default function AboutPage() {
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="page-wrap grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Mission */}
           <div
-            className="rounded-2xl p-8 md:p-10 transition-all duration-400"
+            className="rounded-xl p-8 md:p-10 transition-all duration-400"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",
@@ -187,7 +182,7 @@ export default function AboutPage() {
 
           {/* Vision */}
           <div
-            className="rounded-2xl p-8 md:p-10 transition-all duration-400"
+            className="rounded-xl p-8 md:p-10 transition-all duration-400"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",
@@ -223,9 +218,9 @@ export default function AboutPage() {
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
           <div
-            className="rounded-2xl p-8 md:p-12 grid grid-cols-2 md:grid-cols-4 gap-8"
+            className="rounded-xl p-8 md:p-12 grid grid-cols-2 md:grid-cols-4 gap-8"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",
@@ -256,10 +251,10 @@ export default function AboutPage() {
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
-          <div className="text-center section-head">
+        <div className="page-wrap">
+          <div className="max-w-[680px] section-head">
             <span
-              className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+              className="inline-block text-[15px] font-semibold mb-3"
               style={{ color: "var(--neon-cyan)" }}
             >
               Our Team
@@ -271,7 +266,7 @@ export default function AboutPage() {
               Meet the <span className="gradient-text">Experts</span>
             </h2>
             <p
-              className="text-lg max-w-2xl mx-auto"
+              className="text-lg max-w-2xl"
               style={{ color: "var(--text-secondary)" }}
             >
               A dedicated team of developers, designers, and automation
@@ -285,11 +280,11 @@ export default function AboutPage() {
           </div>
 
           {/* Desktop: 3-col grid */}
-          <div className="hidden lg:grid grid-cols-3 gap-8 max-w-[1120px] mx-auto">
+          <div className="hidden lg:grid grid-cols-3 gap-8 page-wrap">
             {teamMembers.map((member) => (
               <div
                 key={member.name}
-                className="rounded-2xl p-8 text-center transition-all duration-400 hover:-translate-y-1"
+                className="rounded-xl p-8 text-center transition-all duration-400 hover:-translate-y-1"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",
@@ -373,7 +368,7 @@ export default function AboutPage() {
           {/* Marketplace profiles */}
           <div className="mt-10 md:mt-14 text-center">
             <div
-              className="text-[12px] uppercase tracking-[2px] font-semibold mb-4"
+              className="text-[15px] font-semibold mb-4"
               style={{ color: "var(--text-muted)" }}
             >
               Also available on
@@ -385,7 +380,7 @@ export default function AboutPage() {
                   href={m.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 px-5 py-3 rounded-2xl no-underline transition-all duration-300 hover:-translate-y-0.5"
+                  className="inline-flex items-center gap-3 px-5 py-3 rounded-xl no-underline transition-all duration-300 hover:-translate-y-0.5"
                   style={{
                     background: "var(--bg-card)",
                     border: "1px solid var(--card-border)",
@@ -427,10 +422,10 @@ export default function AboutPage() {
           transition: "background 0.4s",
         }}
       >
-        <div className="max-w-[1280px] mx-auto">
-          <div className="text-center section-head">
+        <div className="page-wrap">
+          <div className="max-w-[680px] section-head">
             <span
-              className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
+              className="inline-block text-[15px] font-semibold mb-3"
               style={{ color: "var(--neon-cyan)" }}
             >
               What Drives Us
@@ -447,7 +442,7 @@ export default function AboutPage() {
             {values.map((value) => (
               <div
                 key={value.title}
-                className="rounded-2xl p-7 text-center transition-all duration-400 hover:-translate-y-1"
+                className="rounded-xl p-7 transition-all duration-400 hover:-translate-y-1"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",

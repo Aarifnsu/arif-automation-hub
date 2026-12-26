@@ -122,7 +122,7 @@ export default function BlogPost() {
 
         {/* CTA */}
         <div
-          className="mt-14 rounded-2xl p-8 text-center"
+          className="mt-14 rounded-xl p-8 text-center"
           style={{
             background: "var(--bg-card)",
             border: "1px solid var(--card-border)",

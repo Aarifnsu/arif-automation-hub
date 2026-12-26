@@ -1,12 +1,12 @@
 import Link from "next/link";
-import Image from "next/image";
+import Art from "@/components/Art";
 import { serviceCards } from "@/data/services";
 
 export default function ServicesSection() {
   const [main, ...others] = serviceCards;
   return (
     <section className="section px-4" style={{ background: "var(--page)" }}>
-      <div className="max-w-[1160px] mx-auto">
+      <div className="page-wrap">
         <div className="max-w-[640px] mb-8 md:mb-10">
           <h2 className="home-h2">Everything You Need to Dominate Online</h2>
           <p className="home-lead mt-4">
@@ -33,14 +33,10 @@ export default function ServicesSection() {
                 See Shopify services
               </span>
             </div>
-            <div className="relative flex-1 min-h-[190px]">
-              <Image
-                src="/images/ecommerce-mobile-responsive-sales-growth.webp"
-                alt=""
-                fill
-                sizes="(max-width: 768px) 100vw, 760px"
-                className="object-cover object-right"
-              />
+            <div className="flex-1 min-h-[230px] md:min-h-[260px] relative">
+              <div className="absolute inset-0">
+                <Art kind="store" />
+              </div>
             </div>
           </Link>
 

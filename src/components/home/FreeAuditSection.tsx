@@ -9,7 +9,7 @@ const checks = [
 export default function FreeAuditSection() {
   return (
     <section className="px-4 py-14 md:py-20 text-white" style={{ background: "var(--navy-deep)" }}>
-      <div className="max-w-[1160px] mx-auto">
+      <div className="page-wrap">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-16 items-end">
           <h2 className="font-display text-[clamp(32px,4.6vw,54px)] font-bold leading-[1.08] tracking-[-0.02em] text-balance">
             Get Your Free Website Audit

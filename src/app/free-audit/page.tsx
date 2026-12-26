@@ -65,7 +65,7 @@ export default function FreeAuditPage() {
             }}
           />
         </div>
-        <div className="max-w-[1280px] mx-auto text-center relative z-10">
+        <div className="page-wrap relative z-10">
           <div
             className="inline-flex items-center gap-2 rounded-full text-sm font-semibold mb-6"
             style={{
@@ -85,7 +85,7 @@ export default function FreeAuditPage() {
             <span className="gradient-text">Website Audit</span>
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             Discover hidden issues hurting your website&apos;s performance, SEO,
@@ -97,15 +97,15 @@ export default function FreeAuditPage() {
 
       {/* What's Included */}
       <section className="section px-4" style={{ background: "var(--bg-secondary)" }}>
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
           <h2
-            className="font-display text-3xl md:text-4xl font-bold text-center mb-4"
+            className="font-display text-3xl md:text-4xl font-bold mb-4"
             style={{ color: "var(--text-primary)" }}
           >
             What&apos;s <span className="gradient-text">Included</span>
           </h2>
           <p
-            className="text-center text-lg section-head max-w-2xl mx-auto"
+            className="text-lg section-head max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             Our comprehensive audit covers three critical areas of your online
@@ -115,7 +115,7 @@ export default function FreeAuditPage() {
             {auditFeatures.map((feature) => (
               <div
                 key={feature.title}
-                className="rounded-2xl p-6 md:p-8 transition-all duration-300 hover:-translate-y-1"
+                className="rounded-xl p-6 md:p-8 transition-all duration-300 hover:-translate-y-1"
                 style={{
                   background: "var(--bg-card)",
                   border: "1px solid var(--card-border)",
@@ -157,13 +157,13 @@ export default function FreeAuditPage() {
       <section className="section px-4" style={{ background: "var(--bg-primary)" }}>
         <div className="max-w-[800px] mx-auto">
           <h2
-            className="font-display text-3xl md:text-4xl font-bold text-center mb-4"
+            className="font-display text-3xl md:text-4xl font-bold mb-4"
             style={{ color: "var(--text-primary)" }}
           >
             Request Your <span className="gradient-text">Free Audit</span>
           </h2>
           <p
-            className="text-center text-lg mb-10"
+            className="text-lg mb-10"
             style={{ color: "var(--text-secondary)" }}
           >
             Fill out the form below and we&apos;ll send you a detailed report
@@ -171,7 +171,7 @@ export default function FreeAuditPage() {
           </p>
 
           <div
-            className="rounded-2xl p-6 md:p-8"
+            className="rounded-xl p-6 md:p-8"
             style={{
               background: "var(--bg-card)",
               border: "1px solid var(--card-border)",
@@ -184,7 +184,7 @@ export default function FreeAuditPage() {
 
       {/* Social Proof */}
       <section className="section px-4" style={{ background: "var(--bg-secondary)" }}>
-        <div className="max-w-[1280px] mx-auto text-center">
+        <div className="page-wrap text-center">
           <p
             className="font-display text-xl font-bold mb-2"
             style={{ color: "var(--text-primary)" }}

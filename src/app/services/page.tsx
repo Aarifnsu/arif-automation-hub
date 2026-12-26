@@ -1,17 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import Art, { artFor } from "@/components/Art";
 import Link from "next/link";
 import { serviceCards } from "@/data/services";
 import MobileCarousel from "@/components/MobileCarousel";
-
-const serviceImages: Record<string, string> = {
-  "🛍️": "/images/shopify-complete-store-solution.webp",
-  "🤖": "/images/ai-bot-task-automation-assistant.webp",
-  "💻": "/images/custom-code-development-database.webp",
-  "🎨": "/images/ui-ux-design-creative-tools.webp",
-  "📊": "/images/seo-analytics-performance-dashboard.webp",
-  "📱": "/images/shopify-mobile-app-integration.webp",
-};
 
 export const metadata: Metadata = {
   title: "Our Services",
@@ -39,9 +30,9 @@ export default function ServicesPage() {
           />
         </div>
 
-        <div className="relative z-10 max-w-[1280px] mx-auto text-center">
+        <div className="relative z-10 page-wrap">
           <span
-            className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-4"
+            className="inline-block text-[15px] font-semibold mb-4"
             style={{ color: "var(--neon-cyan)" }}
           >
             What We Do
@@ -53,7 +44,7 @@ export default function ServicesPage() {
             3AH <span className="gradient-text">Services</span>
           </h1>
           <p
-            className="text-lg md:text-xl leading-relaxed max-w-2xl mx-auto"
+            className="text-lg md:text-xl leading-relaxed max-w-2xl"
             style={{ color: "var(--text-secondary)" }}
           >
             End-to-end digital solutions to build, automate, and scale your
@@ -68,26 +59,20 @@ export default function ServicesPage() {
         className="section px-4"
         style={{ background: "var(--bg-secondary)", transition: "background 0.4s" }}
       >
-        <div className="max-w-[1280px] mx-auto">
+        <div className="page-wrap">
         <MobileCarousel autoScrollMs={3000} desktopClassName="grid-cols-2 lg:grid-cols-3 gap-8">
           {serviceCards.map((card) => (
             <div
               key={card.title}
-              className="group rounded-2xl p-6 md:p-8 transition-all duration-300 hover:-translate-y-1 h-full w-full"
+              className="group overflow-hidden rounded-xl p-6 md:p-8 transition-all duration-300 hover:-translate-y-1 h-full w-full"
               style={{
                 background: "var(--bg-card)",
                 border: "1px solid var(--card-border)",
                 boxShadow: "0 4px 24px var(--shadow-color)",
               }}
             >
-              <div className="w-12 h-12 mb-5 relative rounded-lg overflow-hidden">
-                <Image
-                  src={serviceImages[card.icon] || "/images/shopify-complete-store-solution.webp"}
-                  alt={card.title}
-                  width={48}
-                  height={48}
-                  className="object-cover w-full h-full"
-                />
+              <div className="-mx-6 md:-mx-8 -mt-6 md:-mt-8 mb-6 h-48 md:h-56">
+                <Art kind={artFor(card.icon)} />
               </div>
 
               <h3
@@ -139,7 +124,7 @@ export default function ServicesPage() {
         style={{ background: "var(--bg-primary)", transition: "background 0.4s" }}
       >
         <div
-          className="max-w-[800px] mx-auto text-center rounded-2xl p-12 md:p-16"
+          className="max-w-[800px] mx-auto text-center rounded-xl p-12 md:p-16"
           style={{
             background: "var(--bg-card)",
             border: "1px solid var(--card-border)",
