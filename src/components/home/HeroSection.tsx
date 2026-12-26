@@ -1,64 +1,39 @@
 import Link from "next/link";
-import Brand from "@/components/Brand";
-import BrandMeaning from "@/components/BrandMeaning";
+import HeroPeaks from "./HeroPeaks";
+import StorePhone from "./StorePhone";
 
 export default function HeroSection() {
   return (
-    <section
-      className="relative overflow-hidden section-hero px-4"
-      style={{ background: "var(--bg-primary)" }}
-    >
-      <div aria-hidden className="hero-backdrop absolute inset-0 pointer-events-none" />
-
-      <div className="max-w-[1280px] mx-auto w-full grid grid-cols-1 lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-16 items-center relative z-10">
+    <section className="px-4 overflow-hidden" style={{ background: "var(--page)" }}>
+      <div className="max-w-[1160px] mx-auto grid grid-cols-1 lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-12 items-center pt-12 pb-14 md:pt-16 lg:pt-14 lg:pb-20">
         <div>
-          <p className="flex items-center gap-3 mb-5">
-            <Brand className="text-3xl md:text-4xl" />
-            <span
-              className="text-sm md:text-base pl-3"
-              style={{
-                color: "var(--text-secondary)",
-                borderLeft: "1px solid var(--card-border)",
-              }}
-            >
-              Your Triple-A Hub for online growth
-            </span>
-          </p>
-
           <h1
-            className="font-display text-[40px] md:text-6xl xl:text-[68px] font-bold leading-[1.05] tracking-[-0.03em] mb-5 md:mb-6 text-balance"
+            className="font-display text-[42px] md:text-6xl xl:text-[68px] font-bold leading-[1.06] tracking-[-0.03em] text-balance"
             style={{ color: "var(--text-primary)" }}
           >
-            Build. Automate.{" "}
-            <span className="gradient-text">Scale your business.</span>
+            Build. Automate. Scale your business.
           </h1>
-
           <p
-            className="text-base md:text-xl leading-relaxed mb-7 md:mb-9 max-w-xl"
+            className="text-[17px] md:text-xl leading-relaxed mt-5 md:mt-6 max-w-[34rem]"
             style={{ color: "var(--text-secondary)" }}
           >
             3AH designs Shopify stores that sell, builds fast websites, and
             connects them with AI and automation, for businesses worldwide.
           </p>
-
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-            <Link
-              href="/contact"
-              className="btn-primary px-8 py-4 rounded-xl text-base font-semibold text-white no-underline text-center"
-            >
-              Talk to 3AH →
+          <div className="flex flex-col sm:flex-row gap-3 mt-8">
+            <Link href="/contact" className="btn-primary px-7 py-3.5 rounded-lg font-semibold text-white no-underline text-center">
+              Talk to 3AH
             </Link>
-            <Link
-              href="/free-audit"
-              className="btn-outline px-8 py-4 rounded-xl text-base font-semibold no-underline text-center"
-            >
+            <Link href="/free-audit" className="btn-outline px-7 py-3.5 rounded-lg font-semibold no-underline text-center">
               Free Website Audit
             </Link>
           </div>
         </div>
-
-        <div className="w-full max-w-[520px] mx-auto lg:mx-0 lg:justify-self-end">
-          <BrandMeaning />
+        <div className="relative mx-auto w-full max-w-[560px] flex justify-center pt-[13%]">
+          <HeroPeaks className="absolute inset-x-0 bottom-0 w-full h-auto" />
+          <div className="relative max-sm:[zoom:0.8]">
+            <StorePhone />
+          </div>
         </div>
       </div>
     </section>

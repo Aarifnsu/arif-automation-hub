@@ -102,7 +102,6 @@ function LogoItem({ entry }: { entry: LogoEntry }) {
         style={{
           background: "var(--bg-card)",
           border: "1px solid var(--card-border)",
-          boxShadow: "0 2px 10px var(--shadow-color)",
           color: "var(--neon-cyan)",
         }}
       >
@@ -121,21 +120,20 @@ function LogoItem({ entry }: { entry: LogoEntry }) {
 export default function TrustedBySection() {
   return (
     <section
-      className="py-12 md:py-16 px-4 overflow-hidden"
+      className="py-9 md:py-11 px-4 overflow-hidden"
       style={{
-        background: "var(--bg-secondary)",
-        borderBottom: "1px solid var(--card-border)",
+        background: "var(--page)",
         transition: "background 0.4s, border-color 0.4s",
       }}
     >
-      <div className="max-w-[1280px] mx-auto">
+      <div className="max-w-[1160px] mx-auto">
         {/* Heading */}
         <p
-          className="text-center text-[12px] uppercase tracking-[3px] font-semibold mb-8"
+          className="text-center text-[15px] font-semibold mb-6"
           style={{ color: "var(--text-muted)" }}
         >
           Trusted by{" "}
-          <span className="gradient-text font-bold">10+</span>{" "}
+          <span className="font-bold">10+</span>{" "}
           Global Clients
         </p>
 

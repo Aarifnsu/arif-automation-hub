@@ -62,7 +62,7 @@ export default function Navbar() {
           borderBottom: "1px solid var(--card-border)",
         }}
       >
-        <div className="max-w-[1280px] mx-auto flex items-center justify-between h-[72px] xl:h-[80px] px-4 min-[1312px]:px-0 gap-3 relative">
+        <div className="max-w-[1160px] mx-auto flex items-center justify-between h-[72px] xl:h-[80px] px-4 min-[1192px]:px-0 gap-3 relative">
           {/* Mobile burger */}
           <button
             className="hidden max-md:flex flex-col gap-[5px] bg-transparent border-none cursor-pointer absolute left-4 z-10"
@@ -218,10 +218,11 @@ export default function Navbar() {
                     {serviceCategories.map((cat, i) => (
                       <div key={i}>
                         <h4
-                          className="text-white text-xs font-bold rounded-lg uppercase tracking-wider flex items-center justify-between gap-2"
+                          className="font-display text-[15px] font-semibold flex items-center justify-between gap-2"
                           style={{
-                            background: cat.gradient,
-                            padding: "7px 14px",
+                            color: "var(--text-primary)",
+                            borderBottom: "2px solid var(--accent)",
+                            padding: "4px 12px 7px",
                             marginBottom: "6px",
                           }}
                         >
@@ -229,7 +230,7 @@ export default function Navbar() {
                           {cat.badge && (
                             <span
                               className="rounded-full normal-case tracking-normal text-[10px] font-semibold px-2 py-0.5"
-                              style={{ background: "rgba(255,255,255,0.22)" }}
+                              style={{ background: "var(--nav-pill-active-bg)" }}
                             >
                               {cat.badge}
                             </span>
@@ -369,9 +370,9 @@ export default function Navbar() {
                       {serviceCategories.map((cat, i) => (
                         <div key={i} className="mb-2">
                           <h4
-                            className="text-white text-[11px] font-bold rounded-md uppercase tracking-wider flex items-center justify-between gap-2"
+                            className="font-display text-[14px] font-semibold flex items-center justify-between gap-2"
                             style={{
-                              background: cat.gradient,
+                              color: "var(--text-primary)",
                               padding: "5px 10px",
                               marginBottom: "3px",
                             }}
@@ -380,7 +381,7 @@ export default function Navbar() {
                             {cat.badge && (
                               <span
                                 className="rounded-full normal-case tracking-normal text-[9px] font-semibold px-1.5 py-0.5"
-                                style={{ background: "rgba(255,255,255,0.22)" }}
+                                style={{ background: "var(--nav-pill-active-bg)" }}
                               >
                                 {cat.badge}
                               </span>

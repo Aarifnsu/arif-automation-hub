@@ -1,134 +1,70 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
 import { serviceCards } from "@/data/services";
-import MobileCarousel from "@/components/MobileCarousel";
-
-const serviceImages: Record<string, string> = {
-  "🛍️": "/images/shopify-complete-store-solution.webp",
-  "🤖": "/images/ai-bot-task-automation-assistant.webp",
-  "💻": "/images/custom-code-development-database.webp",
-  "🎨": "/images/ui-ux-design-creative-tools.webp",
-  "📊": "/images/seo-analytics-performance-dashboard.webp",
-  "📱": "/images/shopify-mobile-app-integration.webp",
-};
 
 export default function ServicesSection() {
+  const [main, ...others] = serviceCards;
   return (
-    <section
-      className="section px-4"
-      style={{
-        background: "var(--bg-secondary)",
-        transition: "background 0.4s",
-      }}
-    >
-      {/* Section header */}
-      <div className="text-center max-w-[800px] mx-auto section-head">
-        <span
-          className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
-          style={{ color: "var(--neon-cyan)" }}
-        >
-          3AH Services
-        </span>
-        <h2
-          className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.2] mb-4"
-          style={{ color: "var(--text-primary)" }}
-        >
-          Everything You Need to{" "}
-          <span className="gradient-text">Dominate Online</span>
-        </h2>
-        <p
-          className="text-base leading-[1.7]"
-          style={{ color: "var(--text-secondary)" }}
-        >
-          From custom Shopify stores to AI-powered automation, we deliver
-          end-to-end digital solutions that transform your business.
-        </p>
-      </div>
+    <section className="section px-4" style={{ background: "var(--page)" }}>
+      <div className="max-w-[1160px] mx-auto">
+        <div className="max-w-[640px] mb-8 md:mb-10">
+          <h2 className="home-h2">Everything You Need to Dominate Online</h2>
+          <p className="home-lead mt-4">
+            From custom Shopify stores to AI-powered automation, we deliver
+            end-to-end digital solutions that transform your business.
+          </p>
+        </div>
 
-      {/* Services — swipe carousel on mobile, 3 + 3 grid on desktop */}
-      <div className="max-w-[1280px] mx-auto">
-      <MobileCarousel autoScrollMs={3000} desktopClassName="grid-cols-2 lg:grid-cols-3 gap-6">
-        {serviceCards.map((card) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <Link
-            key={card.title}
-            href={card.href}
-            className="group relative overflow-hidden rounded-[20px] p-6 md:p-8 no-underline transition-all duration-400 cursor-pointer h-full w-full"
-            style={{
-              background: "var(--bg-card)",
-              border: "1px solid var(--card-border)",
-            }}
+            href={main.href}
+            className="box box-navy box-link md:col-span-2 lg:row-span-2 no-underline overflow-hidden flex flex-col"
           >
-            {card.badge && (
-              <span
-                className="absolute top-4 right-4 z-10 text-[11px] font-semibold px-2.5 py-1 rounded-full"
-                style={{ background: "#0c1a32", color: "#a5f3fc", border: "1px solid #1f3761" }}
-              >
-                {card.badge}
+            <div className="p-6 md:p-8 md:pb-6">
+              <span className="text-[15px] font-semibold text-[#5fd6f5]">{main.brandName}</span>
+              <h3 className="font-display text-[28px] md:text-[34px] font-bold leading-tight mt-1 mb-3">{main.title}</h3>
+              <p className="box-text max-w-[34rem]">{main.description}</p>
+              <ul className="list-none grid sm:grid-cols-2 gap-x-8 mt-5">
+                {main.features.map((f) => (
+                  <li key={f} className="py-2.5 text-[15px] border-t border-white/15">{f}</li>
+                ))}
+              </ul>
+              <span className="inline-block mt-4 font-semibold underline underline-offset-4 decoration-white/40">
+                See Shopify services
               </span>
-            )}
-
-            {/* Top accent line */}
-            <div
-              className="absolute top-0 left-0 right-0 h-[3px] origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-400"
-              style={{ background: "var(--gradient-blue)" }}
-            />
-
-            <div className="-mx-6 md:-mx-8 -mt-6 md:-mt-8 mb-6 h-44 overflow-hidden">
+            </div>
+            <div className="relative flex-1 min-h-[190px]">
               <Image
-                src={serviceImages[card.icon] || "/images/arif-automation-hub-icon-transparent.webp"}
+                src="/images/ecommerce-mobile-responsive-sales-growth.webp"
                 alt=""
-                width={640}
-                height={360}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                fill
+                sizes="(max-width: 768px) 100vw, 760px"
+                className="object-cover object-right"
               />
             </div>
-            <span
-              className="block font-display text-sm font-semibold mb-1.5"
-              style={{ color: "var(--neon-cyan)" }}
-            >
-              {card.brandName}
-            </span>
-
-            <h3
-              className="font-display text-xl font-semibold mb-3"
-              style={{ color: "var(--text-primary)" }}
-            >
-              {card.title}
-            </h3>
-
-            <p
-              className="text-sm leading-[1.6] mb-4"
-              style={{ color: "var(--text-secondary)" }}
-            >
-              {card.description}
-            </p>
-
-            <ul className="list-none mb-5">
-              {card.features.map((f) => (
-                <li
-                  key={f}
-                  className="text-[13px] py-1 flex items-center gap-2"
-                  style={{ color: "var(--text-secondary)" }}
-                >
-                  <span style={{ color: "var(--neon-cyan)", fontSize: "12px" }}>
-                    →
-                  </span>
-                  {f}
-                </li>
-              ))}
-            </ul>
-
-            <span
-              className="inline-flex items-center gap-1.5 text-sm font-medium transition-all duration-300 group-hover:gap-3"
-              style={{ color: "var(--neon-cyan)" }}
-            >
-              Explore Services →
-            </span>
           </Link>
-        ))}
-      </MobileCarousel>
+
+          {others.map((card) => (
+            <Link key={card.title} href={card.href} className="box box-link p-6 no-underline flex flex-col">
+              <span className="flex items-center justify-between gap-3">
+                <span className="text-[15px] font-semibold" style={{ color: "var(--accent-text)" }}>{card.brandName}</span>
+                {card.badge && (
+                  <span
+                    className="text-[13px] font-semibold px-2.5 py-0.5 rounded"
+                    style={{ background: "var(--tint)", color: "var(--text-primary)" }}
+                  >
+                    Upcoming
+                  </span>
+                )}
+              </span>
+              <h3 className="font-display text-[21px] font-semibold leading-snug mt-1 mb-2">{card.title}</h3>
+              <p className="box-text text-[15px] leading-relaxed">{card.description}</p>
+              <p className="text-[14px] leading-relaxed mt-auto pt-4" style={{ color: "var(--text-muted)" }}>
+                {card.features.join(", ")}
+              </p>
+            </Link>
+          ))}
+        </div>
       </div>
     </section>
   );

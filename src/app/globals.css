@@ -32,40 +32,68 @@
   --nav-pill-active-bg: #16305a;
   --menu-bg: #0c1a32;
   --overlay-dim: rgba(2, 8, 18, 0.55);
+
+  --page: #060d1c;
+  --tint: #0a1529;
+  --box: #0f1f3a;
+  --line: #223a5e;
+  --navy: #143263;
+  --navy-deep: #0c2145;
+  --accent: #22d3ee;
+  --accent-text: #4fd0f3;
+  --danger: #fda29b;
+  --peak-1: #24477d;
+  --peak-2: #22b8e6;
+  --peak-3: #1f6fe0;
+  --peak-line: #5f80a6;
 }
 
 :root[data-theme="light"] {
-  /* Option F — blue→cyan gradient background with frosted-glass cards */
-  --bg-primary: linear-gradient(135deg, #dbeafe 0%, #cffafe 100%);
-  --bg-secondary: linear-gradient(135deg, #c7ddfb 0%, #bdf0f8 100%);
-  --bg-card: rgba(255, 255, 255, 0.55);
-  --bg-card-hover: rgba(255, 255, 255, 0.7);
-  --card-border: rgba(37, 99, 235, 0.22);
-  --text-primary: #0c1929;
-  --text-secondary: #335577;
-  --text-muted: #456289;
-  --nav-bg: rgba(219, 234, 254, 0.85);
-  --electric-blue: #1d4ed8;
-  --neon-cyan: #0e7490;
-  --cyan-glow: #0e7490;
-  --gradient-blue: linear-gradient(135deg, #2563eb, #0277b5);
-  --gradient-text: linear-gradient(100deg, #1d4ed8, #0e7490);
-  --brand-silver: #1b3357;
-  --gradient-glow: linear-gradient(135deg, #0891b2, #0e7490);
-  --shadow-color: rgba(37, 99, 235, 0.1);
-  --shadow-glow: rgba(37, 99, 235, 0.16);
-  --toggle-bg: #b7d3f5;
-  --hero-glow1: rgba(37, 99, 235, 0.1);
-  --hero-glow2: rgba(6, 182, 212, 0.08);
+  /* White page, pale blue-grey bands, navy text and buttons, blue/cyan accents */
+  --bg-primary: #ffffff;
+  --bg-secondary: #eff4f9;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f6f9fc;
+  --card-border: #d8e2ed;
+  --text-primary: #0a2342;
+  --text-secondary: #46607d;
+  --text-muted: #587089;
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --electric-blue: #0b5cc4;
+  --neon-cyan: #0a7396;
+  --cyan-glow: #0a7396;
+  --gradient-blue: #0a2342;
+  --gradient-text: linear-gradient(100deg, #1557c9, #0f9cc9);
+  --brand-silver: #0a2342;
+  --gradient-glow: linear-gradient(135deg, #0b5cc4, #0a7396);
+  --shadow-color: rgba(10, 35, 66, 0.08);
+  --shadow-glow: rgba(10, 35, 66, 0.1);
+  --toggle-bg: #cfdbe8;
+  --hero-glow1: rgba(37, 99, 235, 0.07);
+  --hero-glow2: rgba(6, 182, 212, 0.06);
   --grid-line: rgba(37, 99, 235, 0.05);
-  --trust-bg: linear-gradient(90deg, #bfdbfe, #a5f3fc);
+  --trust-bg: #ffffff;
   --bar-btn-bg: rgba(255, 255, 255, 0.25);
   --bar-btn-border: rgba(255, 255, 255, 0.5);
-  --logo-glow: 0 2px 12px rgba(37, 99, 235, 0.25), 0 0 24px rgba(6, 182, 212, 0.14);
-  --logo-bg: rgba(255, 255, 255, 0.35);
-  --nav-pill-active-bg: rgba(255, 255, 255, 0.85);
-  --menu-bg: linear-gradient(135deg, #eaf3fe 0%, #e4f8fc 100%);
-  --overlay-dim: rgba(12, 25, 41, 0.28);
+  --logo-glow: none;
+  --logo-bg: transparent;
+  --nav-pill-active-bg: #e8f0f8;
+  --menu-bg: #ffffff;
+  --overlay-dim: rgba(7, 26, 51, 0.35);
+
+  --page: #ffffff;
+  --tint: #eff4f9;
+  --box: #ffffff;
+  --line: #d3deea;
+  --navy: #0a2342;
+  --navy-deep: #071a33;
+  --accent: #16a5d4;
+  --accent-text: #0a7396;
+  --danger: #b42318;
+  --peak-1: #0a2342;
+  --peak-2: #22b8e6;
+  --peak-3: #1f6fe0;
+  --peak-line: #7d9ab8;
 }
 
 @theme inline {
@@ -239,12 +267,6 @@ body {
   }
 }
 
-/* Frosted-glass cards in light mode */
-:root[data-theme="light"] [style*="--bg-card"] {
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-}
-
 /* ===== UTILITY CLASSES ===== */
 .gradient-text {
   background: var(--gradient-text);
@@ -303,6 +325,68 @@ body {
 .marquee-mask {
   -webkit-mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
   mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+
+/* ===== HOMEPAGE BOXES ===== */
+@layer components {
+  .home-h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    text-wrap: balance;
+  }
+  .home-lead {
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--text-secondary);
+  }
+  .box {
+    background: var(--box);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    color: var(--text-primary);
+  }
+  .box-text {
+    color: var(--text-secondary);
+  }
+  .box-navy {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #ffffff;
+  }
+  .box-navy .box-text {
+    color: #c3d3e6;
+  }
+  .box-link {
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .box-link:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+  }
+  .field {
+    display: grid;
+    gap: 7px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .field input,
+  .field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--text-primary);
+    background: var(--page);
+    border: 1px solid #8298b0;
+    border-radius: 8px;
+  }
+  .field textarea {
+    resize: vertical;
+  }
 }
 
 :focus-visible {

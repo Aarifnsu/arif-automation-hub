@@ -4,7 +4,7 @@ export default function AnnouncementBar() {
   return (
     <div
       className="relative z-[100] px-4 py-2.5 text-white text-[13px] sm:text-sm"
-      style={{ background: "linear-gradient(90deg, #1e40af, #0369a1)" }}
+      style={{ background: "var(--navy-deep)" }}
     >
       <div className="max-w-[1280px] mx-auto flex items-center justify-center gap-x-5 text-center">
         <span>

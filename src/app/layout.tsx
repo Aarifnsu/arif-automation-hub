@@ -70,14 +70,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      data-theme="dark"
+      data-theme="light"
       className={`${inter.variable} ${spaceGrotesk.variable}`}
       suppressHydrationWarning
     >
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark');`,
+            __html: `document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');`,
           }}
         />
         <script

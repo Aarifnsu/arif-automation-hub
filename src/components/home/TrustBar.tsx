@@ -10,17 +10,17 @@ export default function TrustBar() {
     <section
       className="section-sm px-4"
       style={{
-        background: "var(--trust-bg)",
-        borderTop: "1px solid var(--card-border)",
+        background: "var(--page)",
         borderBottom: "1px solid var(--card-border)",
         transition: "background 0.4s, border-color 0.4s",
       }}
     >
-      <div className="max-w-[1280px] mx-auto grid grid-cols-4 gap-2 md:gap-8 text-center">
+      <div className="max-w-[1160px] mx-auto grid grid-cols-4 gap-2 md:gap-8 text-center">
         {stats.map((stat) => (
           <div key={stat.label}>
             <div
-              className="font-display text-[22px] sm:text-4xl md:text-5xl font-extrabold leading-none gradient-text"
+              className="font-display text-[22px] sm:text-4xl md:text-5xl font-extrabold leading-none"
+              style={{ color: "var(--text-primary)" }}
             >
               {stat.number}
             </div>

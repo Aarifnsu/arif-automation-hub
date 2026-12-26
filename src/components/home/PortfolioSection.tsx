@@ -1,125 +1,62 @@
 import Link from "next/link";
 import Image from "next/image";
-import MobileCarousel from "@/components/MobileCarousel";
+
+const projects = [
+  {
+    image: "/images/online-store-product-showcase.webp",
+    position: "50% 50%",
+    tag: "Shopify",
+    title: "Beauty with Thai",
+    desc: "Complete Shopify store build with custom theme, product setup, and SEO optimization.",
+  },
+  {
+    image: "/images/ecommerce-store-automation-workflow.webp",
+    position: "78% 50%",
+    tag: "AI Automation",
+    title: "Smart Order Processing",
+    desc: "AI-powered workflow automation reducing order processing time by 70%.",
+  },
+  {
+    image: "/images/responsive-web-design-layout.webp",
+    position: "100% 50%",
+    tag: "WordPress",
+    title: "Chemora Buildtech",
+    desc: "Corporate website with modern design, fast loading, and full SEO implementation.",
+  },
+];
 
 export default function PortfolioSection() {
-  const projects = [
-    {
-      image: "/images/online-store-product-showcase.webp",
-      tag: "Shopify",
-      title: "Beauty with Thai",
-      desc: "Complete Shopify store build with custom theme, product setup, and SEO optimization.",
-      gradient: "linear-gradient(135deg, #1e3a5f, #2563eb)",
-      href: "/portfolio",
-    },
-    {
-      image: "/images/ecommerce-store-automation-workflow.webp",
-      tag: "AI Automation",
-      title: "Smart Order Processing",
-      desc: "AI-powered workflow automation reducing order processing time by 70%.",
-      gradient: "linear-gradient(135deg, #1a2f4a, #06b6d4)",
-      href: "/portfolio",
-    },
-    {
-      image: "/images/responsive-web-design-layout.webp",
-      tag: "WordPress",
-      title: "Chemora Buildtech",
-      desc: "Corporate website with modern design, fast loading, and full SEO implementation.",
-      gradient: "linear-gradient(135deg, #0f2b3d, #22d3ee)",
-      href: "/portfolio",
-    },
-  ];
-
   return (
-    <section
-      className="section px-4"
-      style={{
-        background: "var(--bg-secondary)",
-        transition: "background 0.4s",
-      }}
-    >
-      {/* Section header */}
-      <div className="text-center max-w-[800px] mx-auto section-head">
-        <span
-          className="inline-block text-[13px] uppercase tracking-[2px] font-semibold mb-3"
-          style={{ color: "var(--neon-cyan)" }}
-        >
-          3AH Projects
-        </span>
-        <h2
-          className="font-display text-[clamp(28px,4vw,42px)] font-bold leading-[1.2] mb-4"
-          style={{ color: "var(--text-primary)" }}
-        >
-          Projects That{" "}
-          <span className="gradient-text">Speak for Themselves</span>
-        </h2>
-        <p
-          className="text-base leading-[1.7]"
-          style={{ color: "var(--text-secondary)" }}
-        >
-          Real results for real businesses. Explore our latest work across
-          industries.
-        </p>
-      </div>
-
-      {/* Portfolio — swipe on mobile, grid on desktop */}
-      <div className="max-w-[1280px] mx-auto">
-      <MobileCarousel autoScrollMs={3000} desktopClassName="grid-cols-2 lg:grid-cols-3 gap-6">
-        {projects.map((p) => (
-          <div
-            key={p.title}
-            className="group rounded-[20px] overflow-hidden cursor-pointer transition-all duration-400 hover:-translate-y-2 h-full w-full"
-            style={{
-              background: "var(--bg-card)",
-              border: "1px solid var(--card-border)",
-            }}
-          >
-            {/* Thumbnail */}
-            <div
-              className="relative w-full h-[200px] md:h-[260px] overflow-hidden"
-              style={{ background: p.gradient }}
-            >
-              <Image src={p.image} alt={p.title} fill className="object-cover" />
-              {/* Overlay */}
-              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-[rgba(12,25,41,0.85)]">
-                <Link
-                  href={p.href}
-                  className="px-6 py-2.5 rounded-lg text-sm font-semibold text-white no-underline"
-                  style={{ background: "var(--gradient-blue)" }}
-                >
-                  View Project
-                </Link>
+    <section className="section px-4" style={{ background: "var(--page)" }}>
+      <div className="max-w-[1160px] mx-auto">
+        <div className="max-w-[640px] mb-8 md:mb-10">
+          <h2 className="home-h2">Projects That Speak for Themselves</h2>
+          <p className="home-lead mt-4">
+            Real results for real businesses. Explore our latest work across
+            industries.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {projects.map((p) => (
+            <Link key={p.title} href="/portfolio" className="group box box-link overflow-hidden no-underline">
+              <div className="relative aspect-[4/3] overflow-hidden bg-[#071a33]">
+                <Image
+                  src={p.image}
+                  alt=""
+                  fill
+                  sizes="(max-width: 768px) 100vw, 380px"
+                  style={{ objectPosition: p.position }}
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </div>
-            </div>
-
-            {/* Info */}
-            <div className="p-6">
-              <span
-                className="inline-block px-3 py-1 rounded-[20px] text-xs font-medium mb-3"
-                style={{
-                  background: "rgba(37, 99, 235, 0.1)",
-                  border: "1px solid rgba(37, 99, 235, 0.2)",
-                  color: "var(--neon-cyan)",
-                }}
-              >
-                {p.tag}
-              </span>
-              <h3
-                className="font-display text-lg font-semibold mb-2"
-                style={{ color: "var(--text-primary)" }}
-              >
-                {p.title}
-              </h3>
-              <p
-                className="text-sm leading-[1.6]"
-                style={{ color: "var(--text-secondary)" }}
-              >
-                {p.desc}
-              </p>
-            </div>
-          </div>
-        ))}
-      </MobileCarousel>
+              <div className="p-6">
+                <span className="text-[15px] font-semibold" style={{ color: "var(--accent-text)" }}>{p.tag}</span>
+                <h3 className="font-display text-[21px] font-semibold mt-1 mb-2">{p.title}</h3>
+                <p className="box-text text-[15px] leading-relaxed">{p.desc}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
       </div>
     </section>
   );
