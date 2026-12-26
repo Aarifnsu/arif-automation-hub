@@ -28,24 +28,18 @@ const features = [
 export default function WhyUsSection() {
   return (
     <section className="section px-4" style={{ background: "var(--tint)" }}>
-      <div className="page-wrap grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 lg:gap-16">
-        <div>
-          <div className="lg:sticky lg:top-28">
-            <h2 className="home-h2">Why 3AH: Built Different. Deliver Better.</h2>
-            <p className="home-lead mt-4">
-              We combine technical expertise with creative thinking to deliver
-              solutions that actually move the needle.
-            </p>
-          </div>
+      <div className="page-wrap">
+        <div className="page-head mb-8 md:mb-10">
+          <h2 className="home-h2">Why 3AH: Built Different. Deliver Better.</h2>
+          <p className="home-lead mt-4 lg:mt-0">
+            We combine technical expertise with creative thinking to deliver
+            solutions that actually move the needle.
+          </p>
         </div>
-        <dl style={{ borderTop: "3px solid var(--text-primary)" }}>
+        <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 lg:gap-x-10 gap-y-7 lg:gap-y-9">
           {features.map((f) => (
-            <div
-              key={f.title}
-              className="grid sm:grid-cols-[210px_1fr] gap-x-8 gap-y-1 py-5"
-              style={{ borderBottom: "1px solid var(--line)" }}
-            >
-              <dt className="font-display text-lg font-semibold" style={{ color: "var(--text-primary)" }}>{f.title}</dt>
+            <div key={f.title} className="pt-4" style={{ borderTop: "3px solid var(--text-primary)" }}>
+              <dt className="font-display text-xl font-semibold mb-1.5" style={{ color: "var(--text-primary)" }}>{f.title}</dt>
               <dd className="leading-relaxed" style={{ color: "var(--text-secondary)" }}>{f.desc}</dd>
             </div>
           ))}

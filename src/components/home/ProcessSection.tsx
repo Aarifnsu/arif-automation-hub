@@ -20,20 +20,27 @@ const steps = [
 export default function ProcessSection() {
   return (
     <section className="section px-4" style={{ background: "var(--tint)" }}>
-      <div className="page-wrap grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-8 lg:gap-16">
-        <div>
+      <div className="page-wrap">
+        <div className="page-head mb-8 md:mb-10">
           <h2 className="home-h2">From Idea to Launch in 4 Steps</h2>
-          <p className="home-lead mt-4">A proven process that delivers results every time.</p>
+          <p className="home-lead mt-4 lg:mt-0">A proven process that delivers results every time.</p>
         </div>
-        <ol className="list-none">
+        <ol className="list-none grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {steps.map((s, i) => (
-            <li key={s.title} className="grid grid-cols-[44px_1fr] gap-4 pb-7 last:pb-0">
-              <span aria-hidden className="font-display text-[34px] font-bold leading-none" style={{ color: "var(--accent-text)" }}>
+            <li
+              key={s.title}
+              className="box p-5 md:p-6 max-sm:grid max-sm:grid-cols-[40px_1fr] max-sm:gap-x-3"
+            >
+              <span
+                aria-hidden
+                className="block font-display text-[34px] sm:text-[52px] font-bold leading-none sm:mb-4"
+                style={{ color: "var(--accent)" }}
+              >
                 {i + 1}
               </span>
               <div>
-                <h3 className="font-display text-xl font-semibold mb-1" style={{ color: "var(--text-primary)" }}>{s.title}</h3>
-                <p className="leading-relaxed" style={{ color: "var(--text-secondary)" }}>{s.desc}</p>
+                <h3 className="font-display text-xl font-semibold mb-1">{s.title}</h3>
+                <p className="box-text text-[15px] leading-relaxed">{s.desc}</p>
               </div>
             </li>
           ))}

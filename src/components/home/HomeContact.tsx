@@ -35,14 +35,14 @@ export default function HomeContact() {
 
   return (
     <section className="section px-4" style={{ background: "var(--page)" }}>
-      <div className="page-wrap grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
+      <div className="page-wrap grid grid-cols-1 lg:grid-cols-2 lg:items-center gap-8 lg:gap-16">
         <div>
           <h2 className="home-h2">Tell 3AH about your project</h2>
           <p className="home-lead mt-4 max-w-[30rem]">
             Whether you need a new store, a website, better rankings, or a full
             digital makeover, we reply within 24 hours.
           </p>
-          <dl className="mt-7 max-w-[30rem]" style={{ borderTop: "1px solid var(--line)" }}>
+          <dl className="mt-7" style={{ borderTop: "1px solid var(--line)" }}>
             {[
               { k: "Email", v: EMAIL, href: `mailto:${EMAIL}` },
               { k: "WhatsApp", v: "+880 1759-145811", href: WHATSAPP },
